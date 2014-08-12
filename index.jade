@@ -1,0 +1,49 @@
+- var _ = locals._;
+doctype html
+html
+	head
+		meta(charset='utf-8')
+		meta(http-equiv="X-UA-Compatible", content="IE=edge")
+		meta(name="viewport", content="width=device-width")
+		meta(rel="canonical", href="http://leoyuholo.github.io/")
+
+		meta(name="Description", content=_.description)
+		title= _.title
+
+		style
+			include:stylus style.stylus
+	body#leoyuholo
+		div.page-wrapper
+			section.intro#lyhl-intro
+				header
+					h1= _.title
+					h2= _.description
+			if _.contacts
+				.l-row#contact
+					.l-row-header#contact-header
+						h2 Contact
+					.l-row-content#contact-content
+						if _.contacts.email
+							.contact-email= _.contacts.email
+						if _.contacts.github
+							.contact-github
+								a(target="_blank", href="https://github.com/" + _.contacts.github)= "GitHub/" + _.contacts.github
+						if _.contacts.gdoc
+							.contact-gdoc
+								a(target="_blank", href=_.contacts.gdoc.href)= _.contacts.gdoc.text
+			if _.previous
+				.l-row#previous
+					.l-row-header#previous-header
+						h2 Previous
+					.l-row-content#previous-content
+						each previous in _.previous
+							h3= previous.title
+							!= _.md(previous.content)
+			if _.about
+				.l-row#about
+					.l-row-header#about-header
+						h2 About
+					.l-row-content#about-content
+						!= _.md(_.about)
+			footer.l-footer
+				= "Last edited: " + _.date
