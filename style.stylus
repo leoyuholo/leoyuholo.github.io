@@ -105,5 +105,5 @@ footer
 	> a
 		font 1em/1em $sans
 
-.contact-gdoc > a
+.contact-gforms > a
 	font-style italic
