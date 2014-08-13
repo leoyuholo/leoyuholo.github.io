@@ -1,4 +1,5 @@
 - var _ = locals._;
+//- - var _ = {title:'Leo Yu Ho, Lo',description:'Hello! I am Leo, a programmer based at Hong Kong. You can reach me via email: leoyuholo@gmail.com',contacts:{email: 'leoyuholo@gmail.com',github: 'leoyuholo',gdoc: {href: 'https://docs.google.com/spreadsheet/viewform?formkey=dHJKY1JGVUZHRnRHamRHZXQtaVdiRnc6MQ',text: 'Or click here to leave me a message'}},date:new Date().toDateString(),previous:[''],about:'about'};
 doctype html
 html
 	head
@@ -13,11 +14,11 @@ html
 		style
 			include:stylus style.stylus
 	body#leoyuholo
-		div.page-wrapper
+		div.container
 			section.intro#lyhl-intro
 				header
-					h1= _.title
-					h2= _.description
+					h1#title= _.title
+					p#description= _.description
 			if _.contacts
 				.l-row#contact
 					.l-row-header#contact-header
@@ -27,7 +28,7 @@ html
 							.contact-email= _.contacts.email
 						if _.contacts.github
 							.contact-github
-								a(target="_blank", href="https://github.com/" + _.contacts.github)= "GitHub/" + _.contacts.github
+								a(target="_blank", href="https://github.com/" + _.contacts.github)= "github/" + _.contacts.github
 						if _.contacts.gdoc
 							.contact-gdoc
 								a(target="_blank", href=_.contacts.gdoc.href)= _.contacts.gdoc.text
@@ -37,13 +38,19 @@ html
 						h2 Previous
 					.l-row-content#previous-content
 						each previous in _.previous
-							h3= previous.title
-							!= _.md(previous.content)
+							.md-content
+								!= _.md(previous)
 			if _.about
 				.l-row#about
 					.l-row-header#about-header
-						h2 About
+						h2 About me
 					.l-row-content#about-content
-						!= _.md(_.about)
+						.md-content
+							!= _.md(_.about)
 			footer.l-footer
 				= "Last edited: " + _.date
+		script(type='text/javascript').
+			var links = document.links;
+			for (var i = 0, l = links.length; i < l; i++)
+				if (links[i].hostname != window.location.hostname)
+					links[i].target = '_blank';

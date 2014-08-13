@@ -5,20 +5,150 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width">
     <meta rel="canonical" href="http://leoyuholo.github.io/">
-    <meta name="Description" content="Hello! I am Leo, a freelance programmer based at Hong Kong. Feel free to contact me via email: leoyuholo@gmail.com or visit https://github.com/leoyuholo">
+    <meta name="Description" content="Hello! I am Leo, programmer based at Hong Kong. Reach me via email: leoyuholo@gmail.com Or visit github/leoyuholo">
     <title>Leo Yu Ho, Lo</title>
     <style>body {
+  margin: 0 auto;
   width: 90%;
+  max-width: 90%;
+  background-color: #fff;
+  color: #000;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+@media (min-width: 600px) {
+  body {
+    width: 50em;
+    min-width: 30em;
+  }
+}
+a {
+  color: #369;
+  text-decoration: none;
+  font: bold 1em/1em Georgia, "Times New Roman", Times, serif;
+}
+a:visited {
+  color: #aa0078;
+}
+h1,
+h3 {
+  color: #666;
+}
+h2,
+footer {
+  color: #999;
+}
+h1,
+h2 {
+  font-weight: bold;
+}
+h2 {
+  font-size: 1.5em;
+}
+footer {
+  padding: 2em 0;
+  font: italic 1em/1em Tahoma, Geneva, sans-serif;
+}
+.container {
+  margin: 8em auto 0;
+}
+.intro,
+.l-row {
+  border-bottom: solid 1px #ccc;
+}
+#title {
+  margin: 0.2em 0;
+  font-size: 2.5em;
+}
+@media (min-width: 400px) {
+  #title {
+    font-size: 3em;
+  }
+}
+@media (min-width: 600px) {
+  #title {
+    font-size: 4.5em;
+  }
+}
+#description {
+  font: 1.1em/1.5em Tahoma, Geneva, sans-serif;
+}
+.l-row {
+  clear: both;
+  width: 100%;
+  padding: 0.5em 0 2em;
+}
+@media (min-width: 750px) {
+  .l-row {
+    padding: 1.5em 0 2.5em;
+  }
+}
+.l-row-header {
+  font-style: italic;
+}
+@media (min-width: 750px) {
+  .l-row-header {
+    float: left;
+    width: 10em;
+    padding-left: 1em;
+    border-left: solid 0.35em #ccc;
+  }
+}
+@media (min-width: 750px) {
+  .l-row-content {
+    margin-left: 11.35em;
+  }
+}
+#contact-content {
+  display: table;
+  margin: -1em auto 0;
+  font: 1em/1em Tahoma, Geneva, sans-serif;
+}
+@media (min-width: 580px) {
+  #contact-content {
+    margin: 0 auto;
+  }
+}
+@media (min-width: 750px) {
+  #contact-content {
+    display: inherit;
+    margin: inherit;
+  }
+}
+#contact-content > div {
+  width: 80%;
+  margin: 2em auto;
+  text-align: center;
+}
+@media (min-width: 580px) {
+  #contact-content > div {
+    display: inline-block;
+    width: 10em;
+    margin: inherit;
+  }
+}
+.contact-email {
+  padding-top: 3em;
+  background: url("mail.png") no-repeat center top;
+}
+.contact-github {
+  padding-top: 3em;
+  background: url("github.png") no-repeat center top;
+}
+.contact-github > a {
+  font: 1em/1em Tahoma, Geneva, sans-serif;
+}
+.contact-gdoc > a {
+  font-style: italic;
 }
 
     </style>
   </head>
   <body id="leoyuholo">
-    <div class="page-wrapper">
+    <div class="container">
       <section id="lyhl-intro" class="intro">
         <header>
-          <h1>Leo Yu Ho, Lo</h1>
-          <h2>Hello! I am Leo, a freelance programmer based at Hong Kong. Feel free to contact me via email: leoyuholo@gmail.com or visit https://github.com/leoyuholo</h2>
+          <h1 id="title">Leo Yu Ho, Lo</h1>
+          <p id="description">Hello! I am Leo, programmer based at Hong Kong. Reach me via email: leoyuholo@gmail.com Or visit github/leoyuholo</p>
         </header>
       </section>
       <div id="contact" class="l-row">
@@ -27,7 +157,7 @@
         </div>
         <div id="contact-content" class="l-row-content">
           <div class="contact-email">leoyuholo@gmail.com</div>
-          <div class="contact-github"><a target="_blank" href="https://github.com/leoyuholo">GitHub/leoyuholo</a></div>
+          <div class="contact-github"><a target="_blank" href="https://github.com/leoyuholo">github/leoyuholo</a></div>
           <div class="contact-gdoc"><a target="_blank" href="https://docs.google.com/spreadsheet/viewform?formkey=dHJKY1JGVUZHRnRHamRHZXQtaVdiRnc6MQ">Or click here to leave me a message</a></div>
         </div>
       </div>
@@ -36,18 +166,73 @@
           <h2>Previous</h2>
         </div>
         <div id="previous-content" class="l-row-content">
-          <h3>#1</h3><p>Google: <a href="google.com">google</a></p>
+          <div class="md-content"><h3>Timer: Javascript, test driven, responsive, early 2014</h3>
+
+<p><a href="https://github.com/leoyuholo/timer">[GitHub]</a> | <a href="https://leoyuholo.github.io/timer">Demo</a></p>
+          </div>
+          <div class="md-content"><h3>This page: Jade, Stylus, early 2014</h3>
+
+<p><a href="https://github.com/leoyuholo/leoyuholo.github.io">[GitHub]</a> | <a href="http://leoyuholo.github.io/">Demo</a></p>
+          </div>
+          <div class="md-content"><h3>Bundle Compressed B-Tree: C, GTK+, late 2012</h3>
+
+<p><a href="https://github.com/leoyuholo/bcbtree">[GitHub]</a></p>
+          </div>
+          <div class="md-content"><h3>En/Decrypt File: C, OpenSSL, early 2013</h3>
+
+<p><a href="https://github.com/leoyuholo/filecrypt">[GitHub]</a></p>
+          </div>
+          <div class="md-content"><h3>Secure Instant Messaging: Java, Android, late 2012</h3>
+
+<p><a href="https://github.com/leoyuholo/secureim">[GitHub]</a></p>
+          </div>
+          <div class="md-content"><h3>File Dedupication: Java, OpenStack, late 2012</h3>
+
+<p><a href="https://github.com/leoyuholo/dedup">[GitHub]</a></p>
+          </div>
+          <div class="md-content"><h3>P2P File Transfer: C, Linux, socket programming, early 2012</h3>
+
+<p><a href="https://github.com/leoyuholo/peer2peer">[GitHub]</a></p>
+          </div>
+          <div class="md-content"><h3>Jungle Chess: Smalltalk, early 2012</h3>
+
+<p><a href="https://github.com/leoyuholo/junglechess">[GitHub]</a></p>
+          </div>
+          <div class="md-content"><h3>OpenGL Town: C++, OpenGL, late 2011</h3>
+
+<p><a href="https://github.com/leoyuholo/opengltown">[GitHub]</a></p>
+          </div>
+          <div class="md-content"><h3>Sports Day Manager: VB, MySQL, late 2009</h3>
+
+<p><a href="https://github.com/leoyuholo/sportsdaymanager">[GitHub]</a></p>
+          </div>
         </div>
       </div>
       <div id="about" class="l-row">
         <div id="about-header" class="l-row-header">
-          <h2>About</h2>
+          <h2>About me</h2>
         </div>
-        <div id="about-content" class="l-row-content"><p><a href="#about">about</a></p>
+        <div id="about-content" class="l-row-content">
+          <div class="md-content"><p>Besides coding, I like reading books. See if we share any common interest:</p>
+
+<p>Not programming related:</p>
+
+<ul><li><a href="http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890">The World is Flat (Thomas Friedman)</a></li><li><a href="http://www.amazon.com/Freakonomics-Economist-Explores-Hidden-Everything/dp/0060731338">Freakonomics (Steven D. Levitt &amp; Stephen J. Dubner)</a></li><li><a href="http://www.amazon.com/Five-People-You-Meet-Heaven/dp/1401308589">The Five People You Meet in Heaven (Mitch Albom)</a></li><li><a href="http://www.amazon.com/Tuesdays-Morrie-Young-Greatest-Lesson/dp/076790592X">Tuesdays with Morrie (Mitch Albom)</a></li><li><a href="http://www.amazon.com/Steve-Jobs-Walter-Isaacson/dp/1451648537">Steve Jobs (Walter Isaacson)</a></li><li><a href="http://www.amazon.com/Power-Habit-What-Life-Business/dp/081298160X">The Power of Habit (Charles Duhigg)</a></li><li><a href="http://www.amazon.com/How-Win-Friends-Influence-People/dp/0671027034">How to Win Friends and Influence People (Dale Carnegie)</a></li><li><a href="http://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654">The Design of Everyday Things (Don Norman)</a></li><li><a href="http://www.amazon.com/Emotional-Design-Love-Everyday-Things/dp/0465051367">Emotional Design (Don Norman)</a></li><li><a href="http://www.amazon.com/Living-Complexity-Donald-Norman/dp/0262014866">Living with Complexity (Don Norman)</a></li><li><a href="http://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959">The Mythical Man Month (Frederick Brooks)</a></li><li><a href="http://www.amazon.com/Waltzing-Bears-Managing-Software-Projects/dp/0932633609">Waltzing With Bears (Tom DeMarco &amp; Timothy Lister)</a></li><li><a href="http://www.amazon.com/Elephants-Dance-Inside-Historic-Turnaround/dp/0060523794">Who Says Elephants Can&#39;t Dance? (Louis Gerstner)</a></li><li><a href="http://www.amazon.com/Just-Fun-Story-Accidental-Revolutionary/dp/0066620732">Just For Fun (Linus Torvalds)</a></li><li><a href="http://www.amazon.com/Pragmatic-Thinking-Learning-Refactor-Programmers/dp/1934356050">Pragmatic Thinking and Learning (Andy Hunt)</a></li><li><a href="http://www.amazon.com/Great-Feuds-Science-Liveliest-Disputes/dp/0471350664">Great Feuds in Science (Hal Hellman)</a></li><li><a href="http://www.amazon.com/Great-Feuds-Mathematics-Liveliest-Disputes/dp/0471648779">Great Feuds in Mathematics (Hal Hellman)</a></li><li><a href="http://www.amazon.com/3-Idiots-Aamir-Khan/dp/B004O0U264">3 idiots (Movie)</a></li><li><a href="http://www.amazon.co.uk/Worlds-Greenest-Homes-Complete-Season/dp/B00HVQ6J9C">World&#39;s Greenest Homes (TV Series)</a></li><li><a href="http://en.wikipedia.org/wiki/Steven_N._S._Cheung">張五常 (Steven Ng-Sheong Cheung)</a></li><li><a href="http://en.wikipedia.org/wiki/Kenichi_Ohmae">大前研一 (Kenichi Ohmae)</a></li><li><a href="http://www.amazon.cn/%E8%B4%A7%E5%B8%81%E6%88%98%E4%BA%89-%E5%AE%8B%E9%B8%BF%E5%85%B5/dp/B005OG1W98">貨幣戰爭 (宋鴻兵)</a></li><li><a href="http://www.amazon.cn/%E5%BF%83%E7%90%86%E5%AD%A6%E6%98%AF%E4%BB%80%E4%B9%88-%E5%B4%94%E4%B8%BD%E5%A8%9F/dp/B0012KE4T0">心理學是什麼 (崔麗娟)</a></li><li><a href="http://product.dangdang.com/20297479.html">大學之理念 (金耀基)</a></li><li><a href="http://product.dangdang.com/8779641.html">IT史記 (方興東 &amp; 王俊秀)</a></li><li><a href="http://www.amazon.cn/%E6%B5%AA%E6%BD%AE%E4%B9%8B%E5%B7%85-%E5%90%B4%E5%86%9B/dp/B00D73BJWK">浪潮之巔 (吳軍)</a></li><li><a href="http://www.amazon.cn/%E6%95%B0%E5%AD%A6%E4%B9%8B%E7%BE%8E-%E5%90%B4%E5%86%9B/dp/B0084ASO7E">數學之美 (吳軍)</a></li><li><a href="http://www.amazon.cn/%E6%89%93%E9%80%A0Facebook-%E4%BA%B2%E5%8E%86Facebook%E7%88%86%E5%8F%91%E7%9A%845%E5%B9%B4-%E7%8E%8B%E6%B7%AE/dp/B00ANI5YXW">打造Facebook (王淮 &amp; 祝文讓)</a></li></ul>
+
+<p>Programming related:</p>
+
+<ul><li><a href="http://www.amazon.com/C-Programming-Language-2nd/dp/0131103628">The C Programming Language (Brian Kernighan &amp; Dennis Ritchie)</a>,</li><li><a href="http://www.amazon.com/High-Performance-Browser-Networking-performance/dp/1449344763">High Performance Browser Networking (Ilya Grigorik)</a>,</li><li><a href="http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742">Javascript: The Good Parts (Douglas Crockford)</a>,</li><li><a href="http://www.amazon.com/Structure-Interpretation-Computer-Programs-Engineering/dp/0262510871">Structure and Interpretation of Computer Programs (Harold Abelson &amp; Gerald Jay Sussman &amp; Julie Sussman)</a>,</li><li><a href="http://www.amazon.com/Modern-Operating-Systems-Andrew-Tanenbaum/dp/0136006639">Modern Operating Systems (Andrew Tanenbaum)</a>,</li><li><a href="http://www.amazon.com/Introduction-Algorithms-3rd-Thomas-Cormen/dp/0262033844">Introduction To Algorithms (Thomas Cormen &amp; Charles Leiserson &amp; Ronald Rivest &amp; Clifford Stein)</a>,</li><li><a href="http://www.amazon.com/Node-js-Right-Way-Server-Side-JavaScript/dp/1937785734">Node.js the Right Way (Jim Wilson)</a>,</li><li><a href="http://www.amazon.com/Zen-CSS-Design-Visual-Enlightenment/dp/0321303474">The Zen Of CSS Design Visual Enlightenment (Dave Shea &amp; Molly Holzschlag)</a>,</li><li><a href="http://www.amazon.com/Scalable-Modular-Architecture-Jonathan-Snook/dp/0985632100">Scalable And Modular Architecture For CSS (Jonathan Snook)</a>,</li><li><a href="http://www.amazon.com/Responsive-Design-Brief-People-Websites/dp/098444257X">Responsive Web Design (Ethan Marcotte)</a>,</li><li><a href="http://www.amazon.com/Compilers-Principles-Techniques-Tools-2nd/dp/0321486811">Dragon Book (Alfred Aho &amp; Monica Lam &amp; Ravi Sethi &amp; Jeffrey Ullman)</a>,</li><li><a href="http://www.amazon.com/Test-Driven-Development-Kent-Beck/dp/0321146530">Test Driven Development By Example (Kent Beck)</a></li></ul>
+          </div>
         </div>
       </div>
-      <footer class="l-footer">Last edited: Tue Aug 12 2014
+      <footer class="l-footer">Last edited: August, 2014
       </footer>
     </div>
+    <script type="text/javascript">
+      var links = document.links;
+      for (var i = 0, l = links.length; i < l; i++)
+      	if (links[i].hostname != window.location.hostname)
+      		links[i].target = '_blank';
+    </script>
   </body>
 </html>

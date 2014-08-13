@@ -5,35 +5,33 @@ var jade = require('jade'),
 
 var inputFile = './index.jade',
 	outputFile = './index.html',
-	locals = {},
+	locals = require('./basicinfo.json'),
 	options = {};
 
 options.pretty = true;
 
-locals = {
-	title: 'Leo Yu Ho, Lo',
-	description: 'Hello! I am Leo, a freelance programmer based at Hong Kong. Feel free to contact me via email: leoyuholo@gmail.com or visit https://github.com/leoyuholo',
-	contacts: {
-		email: 'leoyuholo@gmail.com',
-		github: 'leoyuholo',
-		gdoc: {
-			href: 'https://docs.google.com/spreadsheet/viewform?formkey=dHJKY1JGVUZHRnRHamRHZXQtaVdiRnc6MQ',
-			text: 'Or click here to leave me a message'
-		}
-	}
-};
-
 locals.md = md;
-locals.date = new Date().toDateString();
+var date = new Date(),
+	monthMapping = [
+		'January',
+		'February',
+		'March',
+		'April',
+		'May',
+		'June',
+		'July',
+		'August',
+		'September',
+		'October',
+		'November',
+		'December']
+locals.date = monthMapping[date.getMonth()] + ', ' + date.getFullYear();
 
-locals.previous = [
-	{
-		title: '#1',
-		content: 'Google: [google](google.com)'
-	}
-];
+locals.previous = fs.readdirSync('./previous').map(function (filename) {
+	return fs.readFileSync('./previous/' + filename, {encoding: 'utf-8'});
+}).reverse();
 
-locals.about = '[about](#about)';
+locals.about = fs.readFileSync('about.md', {encoding: 'utf-8'});
 
 options._ = locals;
 

@@ -1,2 +1,109 @@
+
+$serif = Georgia, "Times New Roman", Times, serif
+$sans = Tahoma, Geneva, sans-serif
+
 body
-	width: 90%
+	margin 0 auto
+
+	width 90%
+	max-width 90%
+
+	background-color #fff
+
+	color #000
+	font-family $serif
+
+	@media (min-width: 600px)
+		width 50em
+		min-width 30em
+
+a
+	color #369
+	text-decoration none
+	font bold 1em/1em $serif
+a:visited
+	color #AA0078
+
+h1, h3
+	color #666
+
+h2, footer
+	color #999
+
+h1, h2
+	font-weight bold
+
+h2
+	font-size 1.5em
+
+footer
+	padding 2em 0
+	font italic 1em/1em $sans
+
+.container
+	margin 8em auto 0
+
+.intro, .l-row
+	border-bottom solid 1px #ccc
+
+#title
+	margin 0.2em 0
+	font-size 2.5em
+	@media (min-width: 400px)
+		font-size 3em
+	@media (min-width: 600px)
+		font-size 4.5em
+
+#description
+	font 1.1em/1.5em $sans
+
+.l-row
+	clear both
+	width 100%
+	padding 0.5em 0 2em
+	@media (min-width: 750px)
+		padding 1.5em 0 2.5em
+
+.l-row-header
+	font-style italic
+	@media (min-width: 750px)
+		float left
+		width 10em
+		padding-left 1em
+		border-left solid 0.35em #ccc
+
+.l-row-content
+	@media (min-width: 750px)
+		margin-left 11.35em
+
+#contact-content
+	display table
+	margin -1em auto 0
+	font 1em/1em $sans
+	@media (min-width: 580px)
+		margin 0 auto
+	@media (min-width: 750px)
+		display inherit
+		margin inherit
+
+#contact-content > div
+	width 80%
+	margin 2em auto
+	text-align center
+	@media (min-width: 580px)
+		display inline-block
+		width 10em
+		margin inherit
+
+.contact-email
+	padding-top 3em
+	background url("mail.png") no-repeat center top
+
+.contact-github
+	padding-top 3em
+	background url("github.png") no-repeat center top
+	> a
+		font 1em/1em $sans
+
+.contact-gdoc > a
+	font-style italic
