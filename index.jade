@@ -27,14 +27,9 @@ html
 						h2 Contact
 					.l-row-content#contact-content
 						if _.contacts.email
-							.contact-email
-								i.fa.fa-envelope-o.fa-3x
-								br
-								= _.contacts.email
+							.contact-email= _.contacts.email
 						if _.contacts.github
 							.contact-github
-								i.fa.fa-github.fa-3x
-								br
 								a(target="_blank", href="https://github.com/" + _.contacts.github)= "github/" + _.contacts.github
 						if _.contacts.gform
 							.contact-gform

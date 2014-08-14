@@ -95,8 +95,17 @@ footer
 		margin inherit
 
 .contact-email, .contact-github
+	padding-top 3.3em
+	background-repeat no-repeat
+	background-position center top
 	> a
 		font 1em/1em $sans
 
+.contact-email
+	background-image url("mail.png")
+
+.contact-github
+	background-image url("github.png")
+	
 .contact-gform > a
 	font-style italic
