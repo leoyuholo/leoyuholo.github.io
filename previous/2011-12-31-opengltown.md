@@ -1,2 +1,2 @@
-### OpenGL Town: C++, OpenGL, late 2011
-[[GitHub]](https://github.com/leoyuholo/opengltown)
+### OpenGL Town, late 2011
+> C++, OpenGL [[GitHub]](https://github.com/leoyuholo/opengltown)

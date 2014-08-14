@@ -1,2 +1,2 @@
-### Jungle Chess: Smalltalk, early 2012
-[[GitHub]](https://github.com/leoyuholo/junglechess)
+### Jungle Chess, early 2012
+> Smalltalk [[GitHub]](https://github.com/leoyuholo/junglechess)

@@ -13,6 +13,7 @@ html
 
 		style
 			include:stylus style.stylus
+		<link href="http://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
 	body#leoyuholo
 		div.container
 			section.intro#lyhl-intro
@@ -25,13 +26,17 @@ html
 						h2 Contact
 					.l-row-content#contact-content
 						if _.contacts.email
-							.contact-email= _.contacts.email
+							.contact-email
+								i.fa.fa-envelope-o.fa-3x
+								= _.contacts.email
 						if _.contacts.github
 							.contact-github
+								i.fa.fa-github.fa-3x
+								br
 								a(target="_blank", href="https://github.com/" + _.contacts.github)= "github/" + _.contacts.github
-						if _.contacts.gforms
-							.contact-gforms
-								a(target="_blank", href=_.contacts.gforms.href)= _.contacts.gforms.text
+						if _.contacts.gform
+							.contact-gform
+								a(target="_blank", href=_.contacts.gform.href)= _.contacts.gform.text
 			if _.previous
 				.l-row#previous
 					.l-row-header#previous-header

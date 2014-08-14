@@ -126,22 +126,15 @@ footer {
     margin: inherit;
   }
 }
-.contact-email {
-  padding-top: 3em;
-  background: url("mail.png") no-repeat center top;
-}
-.contact-github {
-  padding-top: 3em;
-  background: url("github.png") no-repeat center top;
-}
+.contact-email > a,
 .contact-github > a {
   font: 1em/1em Tahoma, Geneva, sans-serif;
 }
-.contact-gforms > a {
+.contact-gform > a {
   font-style: italic;
 }
 
-    </style>
+    </style><link href="http://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css" rel="stylesheet">
   </head>
   <body id="leoyuholo">
     <div class="container">
@@ -156,9 +149,10 @@ footer {
           <h2>Contact</h2>
         </div>
         <div id="contact-content" class="l-row-content">
-          <div class="contact-email">leoyuholo@gmail.com</div>
-          <div class="contact-github"><a target="_blank" href="https://github.com/leoyuholo">github/leoyuholo</a></div>
-          <div class="contact-gforms"><a target="_blank" href="https://docs.google.com/forms/d/1TDZ7tkW370LQs_EGpHtjA6OYN2MhTB2Na3pt6NXSFCw/viewform?usp=send_form">Or click here to leave me a message</a></div>
+          <div class="contact-email"><i class="fa fa-envelope-o fa-3x"></i>leoyuholo@gmail.com
+          </div>
+          <div class="contact-github"><i class="fa fa-github fa-3x"></i><br><a target="_blank" href="https://github.com/leoyuholo">github/leoyuholo</a></div>
+          <div class="contact-gform"><a target="_blank" href="https://docs.google.com/forms/d/1TDZ7tkW370LQs_EGpHtjA6OYN2MhTB2Na3pt6NXSFCw/viewform?usp=send_form">Or click here to leave me a message</a></div>
         </div>
       </div>
       <div id="previous" class="l-row">
@@ -166,55 +160,57 @@ footer {
           <h2>Previous</h2>
         </div>
         <div id="previous-content" class="l-row-content">
-          <div class="md-content"><h3>Timer: Javascript, test driven, responsive, early 2014</h3>
+          <div class="md-content"><h3>Timer, early 2014</h3>
 
-<p><a href="https://github.com/leoyuholo/timer">[GitHub]</a> | <a href="https://leoyuholo.github.io/timer">Demo</a></p>
+<blockquote><p>Javascript, test driven, responsive <a href="https://github.com/leoyuholo/timer">[GitHub]</a> | <a href="https://leoyuholo.github.io/timer">Demo</a></p></blockquote>
           </div>
-          <div class="md-content"><h3>This page: Jade, Stylus, early 2014</h3>
+          <div class="md-content"><h3>This page, early 2014</h3>
 
-<p><a href="https://github.com/leoyuholo/leoyuholo.github.io">[GitHub]</a> | <a href="http://leoyuholo.github.io/">Demo</a></p>
+<blockquote><p>Jade, Stylus, responsive <a href="https://github.com/leoyuholo/leoyuholo.github.io">[GitHub]</a> | <a href="http://leoyuholo.github.io/">Demo</a></p></blockquote>
           </div>
-          <div class="md-content"><h3>Auth: Javascript, node.js, early 2014</h3>
+          <div class="md-content"><h3>Auth, early 2014</h3>
 
-<p><a href="https://github.com/leoyuholo/auth">[GitHub]</a></p>
-          </div>
-          <div class="md-content"><h3>Bundle Compressed B-Tree: C, GTK+, late 2012</h3>
-
-<p><a href="https://github.com/leoyuholo/bcbtree">[GitHub]</a></p>
-          </div>
-          <div class="md-content"><h3>En/Decrypt File: C, OpenSSL, early 2013</h3>
-
-<p><a href="https://github.com/leoyuholo/filecrypt">[GitHub]</a></p>
-          </div>
-          <div class="md-content"><h3>Secure Instant Messaging: Java, Android, late 2012</h3>
-
-<p><a href="https://github.com/leoyuholo/secureim">[GitHub]</a></p>
-          </div>
-          <div class="md-content"><h3>File Dedupication: Java, OpenStack, late 2012</h3>
-
-<p><a href="https://github.com/leoyuholo/dedup">[GitHub]</a></p>
-          </div>
-          <div class="md-content"><h3>P2P File Transfer: C, Linux, socket programming, early 2012</h3>
-
-<p><a href="https://github.com/leoyuholo/peer2peer">[GitHub]</a></p>
-          </div>
-          <div class="md-content"><h3>Jungle Chess: Smalltalk, early 2012</h3>
-
-<p><a href="https://github.com/leoyuholo/junglechess">[GitHub]</a></p>
-          </div>
-          <div class="md-content"><h3>Tech News: PHP, MySQL, early 2012</h3>
-
-<p><a href="https://github.com/leoyuholo/technews">[GitHub]</a></p>
+<blockquote><p>Javascript, node.js <a href="https://github.com/leoyuholo/auth">[GitHub]</a></p></blockquote>
           </div>
           <div class="md-content"><h3>CUHK Robocon Team member, 2011 - 2013</h3>
-          </div>
-          <div class="md-content"><h3>OpenGL Town: C++, OpenGL, late 2011</h3>
 
-<p><a href="https://github.com/leoyuholo/opengltown">[GitHub]</a></p>
+<blockquote><p>I was one of the programmers in the team participating in <a href="http://en.wikipedia.org/wiki/ABU_Robocon">ABU Robocon</a>.</p></blockquote>
           </div>
-          <div class="md-content"><h3>Sports Day Manager: VB, MySQL, late 2009</h3>
+          <div class="md-content"><h3>En/Decrypt File, early 2013</h3>
 
-<p><a href="https://github.com/leoyuholo/sportsdaymanager">[GitHub]</a></p>
+<blockquote><p>C, OpenSSL <a href="https://github.com/leoyuholo/filecrypt">[GitHub]</a></p></blockquote>
+          </div>
+          <div class="md-content"><h3>Secure Instant Messaging, late 2012</h3>
+
+<blockquote><p>Java, Android <a href="https://github.com/leoyuholo/secureim">[GitHub]</a></p></blockquote>
+          </div>
+          <div class="md-content"><h3>File Dedupication, late 2012</h3>
+
+<blockquote><p>Java <a href="https://github.com/leoyuholo/dedup">[GitHub]</a></p></blockquote>
+          </div>
+          <div class="md-content"><h3>Bundle Compressed B-Tree, late 2012</h3>
+
+<blockquote><p>C, GTK+ <a href="https://github.com/leoyuholo/bcbtree">[GitHub]</a></p></blockquote>
+          </div>
+          <div class="md-content"><h3>P2P File Transfer, early 2012</h3>
+
+<blockquote><p>C, Linux, socket programming <a href="https://github.com/leoyuholo/peer2peer">[GitHub]</a></p></blockquote>
+          </div>
+          <div class="md-content"><h3>Jungle Chess, early 2012</h3>
+
+<blockquote><p>Smalltalk <a href="https://github.com/leoyuholo/junglechess">[GitHub]</a></p></blockquote>
+          </div>
+          <div class="md-content"><h3>Tech News, late 2011</h3>
+
+<blockquote><p>PHP, MySQL <a href="https://github.com/leoyuholo/technews">[GitHub]</a></p></blockquote>
+          </div>
+          <div class="md-content"><h3>OpenGL Town, late 2011</h3>
+
+<blockquote><p>C++, OpenGL <a href="https://github.com/leoyuholo/opengltown">[GitHub]</a></p></blockquote>
+          </div>
+          <div class="md-content"><h3>Sports Day Manager, early 2010</h3>
+
+<blockquote><p>Visual Basic, MySQL <a href="https://github.com/leoyuholo/sportsdaymanager">[GitHub]</a></p></blockquote>
           </div>
         </div>
       </div>

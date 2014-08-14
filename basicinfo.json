@@ -1,10 +1,11 @@
 {
 	"title": "Leo Yu Ho, Lo",
 	"description": "Hello! I am Leo, programmer based at Hong Kong. Reach me via email: leoyuholo@gmail.com Or visit github/leoyuholo",
+	"repository": "https://github.com/leoyuholo/leoyuholo.github.io",
 	"contacts": {
 		"email": "leoyuholo@gmail.com",
 		"github": "leoyuholo",
-		"gforms": {
+		"gform": {
 			"href": "https://docs.google.com/forms/d/1TDZ7tkW370LQs_EGpHtjA6OYN2MhTB2Na3pt6NXSFCw/viewform?usp=send_form",
 			"text": "Or click here to leave me a message"
 		}

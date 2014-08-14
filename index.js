@@ -24,7 +24,7 @@ var date = new Date(),
 		'September',
 		'October',
 		'November',
-		'December']
+		'December'];
 locals.date = monthMapping[date.getMonth()] + ', ' + date.getFullYear();
 
 locals.previous = fs.readdirSync('./previous').map(function (filename) {
