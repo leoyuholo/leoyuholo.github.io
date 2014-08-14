@@ -27,7 +27,7 @@ a:visited
 h1, h3
 	color #666
 
-h2, footer
+h2, .l-footer
 	color #999
 
 h1, h2
@@ -36,7 +36,7 @@ h1, h2
 h2
 	font-size 1.5em
 
-footer
+.l-footer
 	padding 2em 0
 	font italic 1em/1em $sans
 
