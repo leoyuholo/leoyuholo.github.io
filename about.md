@@ -33,18 +33,18 @@ Not programming related:
 
 Programming related:
 
-- [The C Programming Language (Brian Kernighan & Dennis Ritchie)][The C Programming Language (Brian Kernighan & Dennis Ritchie)],
-- [High Performance Browser Networking (Ilya Grigorik)][High Performance Browser Networking (Ilya Grigorik)],
-- [Javascript: The Good Parts (Douglas Crockford)][Javascript: The Good Parts (Douglas Crockford)],
-- [Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)][Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)],
-- [Modern Operating Systems (Andrew Tanenbaum)][Modern Operating Systems (Andrew Tanenbaum)],
-- [Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)][Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)],
-- [Computer graphics through OpenGL (Sumanta Guha)][Computer graphics through OpenGL (Sumanta Guha)],
-- [Node.js the Right Way (Jim Wilson)][Node.js the Right Way (Jim Wilson)],
-- [The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)][The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)],
-- [Scalable And Modular Architecture For CSS (Jonathan Snook)][Scalable And Modular Architecture For CSS (Jonathan Snook)],
-- [Responsive Web Design (Ethan Marcotte)][Responsive Web Design (Ethan Marcotte)],
-- [Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)][Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)],
+- [The C Programming Language (Brian Kernighan & Dennis Ritchie)][The C Programming Language (Brian Kernighan & Dennis Ritchie)]
+- [High Performance Browser Networking (Ilya Grigorik)][High Performance Browser Networking (Ilya Grigorik)]
+- [Javascript: The Good Parts (Douglas Crockford)][Javascript: The Good Parts (Douglas Crockford)]
+- [Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)][Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)]
+- [Modern Operating Systems (Andrew Tanenbaum)][Modern Operating Systems (Andrew Tanenbaum)]
+- [Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)][Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)]
+- [Computer graphics through OpenGL (Sumanta Guha)][Computer graphics through OpenGL (Sumanta Guha)]
+- [Node.js the Right Way (Jim Wilson)][Node.js the Right Way (Jim Wilson)]
+- [The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)][The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)]
+- [Scalable And Modular Architecture For CSS (Jonathan Snook)][Scalable And Modular Architecture For CSS (Jonathan Snook)]
+- [Responsive Web Design (Ethan Marcotte)][Responsive Web Design (Ethan Marcotte)]
+- [Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)][Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)]
 - [Test Driven Development By Example (Kent Beck)][Test Driven Development By Example (Kent Beck)]
 
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
