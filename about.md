@@ -1,4 +1,4 @@
-Besides coding, I like reading books. See if we share any common interest:
+Besides coding, I like reading books. Here are what I have read.
 
 Not programming related:
 
