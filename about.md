@@ -39,6 +39,7 @@ Programming related:
 - [Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)][Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)],
 - [Modern Operating Systems (Andrew Tanenbaum)][Modern Operating Systems (Andrew Tanenbaum)],
 - [Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)][Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)],
+- [Computer graphics through OpenGL (Sumanta Guha)][Computer graphics through OpenGL (Sumanta Guha)],
 - [Node.js the Right Way (Jim Wilson)][Node.js the Right Way (Jim Wilson)],
 - [The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)][The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)],
 - [Scalable And Modular Architecture For CSS (Jonathan Snook)][Scalable And Modular Architecture For CSS (Jonathan Snook)],
@@ -83,6 +84,7 @@ Programming related:
 [Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)]: http://www.amazon.com/Structure-Interpretation-Computer-Programs-Engineering/dp/0262510871
 [Modern Operating Systems (Andrew Tanenbaum)]: http://www.amazon.com/Modern-Operating-Systems-Andrew-Tanenbaum/dp/0136006639
 [Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)]: http://www.amazon.com/Introduction-Algorithms-3rd-Thomas-Cormen/dp/0262033844
+[Computer graphics through OpenGL (Sumanta Guha)]: http://www.amazon.com/Computer-Graphics-Through-OpenGL-Experiments/dp/1439846200
 [Node.js the Right Way (Jim Wilson)]: http://www.amazon.com/Node-js-Right-Way-Server-Side-JavaScript/dp/1937785734
 [The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)]: http://www.amazon.com/Zen-CSS-Design-Visual-Enlightenment/dp/0321303474
 [Scalable And Modular Architecture For CSS (Jonathan Snook)]: http://www.amazon.com/Scalable-Modular-Architecture-Jonathan-Snook/dp/0985632100
