@@ -1,7 +1,5 @@
 Besides coding, I like reading books. Here are what I have read.
 
-Not programming related:
-
 - [The World is Flat (Thomas Friedman)][The World is Flat (Thomas Friedman)]
 - [Freakonomics (Steven D. Levitt & Stephen J. Dubner)][Freakonomics (Steven D. Levitt & Stephen J. Dubner)]
 - [The Five People You Meet in Heaven (Mitch Albom)][The Five People You Meet in Heaven (Mitch Albom)]
@@ -19,20 +17,6 @@ Not programming related:
 - [Pragmatic Thinking and Learning (Andy Hunt)][Pragmatic Thinking and Learning (Andy Hunt)]
 - [Great Feuds in Science (Hal Hellman)][Great Feuds in Science (Hal Hellman)]
 - [Great Feuds in Mathematics (Hal Hellman)][Great Feuds in Mathematics (Hal Hellman)]
-- [3 idiots (Movie)][3 idiots (Movie)]
-- [World's Greenest Homes (TV Series)][World's Greenest Homes (TV Series)]
-- [張五常 (Steven Ng-Sheong Cheung)][張五常 (Steven Ng-Sheong Cheung)]
-- [大前研一 (Kenichi Ohmae)][大前研一 (Kenichi Ohmae)]
-- [貨幣戰爭 (宋鴻兵)][貨幣戰爭 (宋鴻兵)]
-- [心理學是什麼 (崔麗娟)][心理學是什麼 (崔麗娟)]
-- [大學之理念 (金耀基)][大學之理念 (金耀基)]
-- [IT史記 (方興東 & 王俊秀)][IT史記 (方興東 & 王俊秀)]
-- [浪潮之巔 (吳軍)][浪潮之巔 (吳軍)]
-- [數學之美 (吳軍)][數學之美 (吳軍)]
-- [打造Facebook (王淮 & 祝文讓)][打造Facebook (王淮 & 祝文讓)]
-
-Programming related:
-
 - [The C Programming Language (Brian Kernighan & Dennis Ritchie)][The C Programming Language (Brian Kernighan & Dennis Ritchie)]
 - [High Performance Browser Networking (Ilya Grigorik)][High Performance Browser Networking (Ilya Grigorik)]
 - [Javascript: The Good Parts (Douglas Crockford)][Javascript: The Good Parts (Douglas Crockford)]
@@ -46,6 +30,17 @@ Programming related:
 - [Responsive Web Design (Ethan Marcotte)][Responsive Web Design (Ethan Marcotte)]
 - [Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)][Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)]
 - [Test Driven Development By Example (Kent Beck)][Test Driven Development By Example (Kent Beck)]
+- [3 idiots (Movie)][3 idiots (Movie)]
+- [World's Greenest Homes (TV Series)][World's Greenest Homes (TV Series)]
+- [張五常 (Steven Ng-Sheong Cheung)][張五常 (Steven Ng-Sheong Cheung)]
+- [大前研一 (Kenichi Ohmae)][大前研一 (Kenichi Ohmae)]
+- [貨幣戰爭 (宋鴻兵)][貨幣戰爭 (宋鴻兵)]
+- [心理學是什麼 (崔麗娟)][心理學是什麼 (崔麗娟)]
+- [大學之理念 (金耀基)][大學之理念 (金耀基)]
+- [IT史記 (方興東 & 王俊秀)][IT史記 (方興東 & 王俊秀)]
+- [浪潮之巔 (吳軍)][浪潮之巔 (吳軍)]
+- [數學之美 (吳軍)][數學之美 (吳軍)]
+- [打造Facebook (王淮 & 祝文讓)][打造Facebook (王淮 & 祝文讓)]
 
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
 [The World is Flat (Thomas Friedman)]: http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890
