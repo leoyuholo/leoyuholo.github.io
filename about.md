@@ -1,88 +1,267 @@
-Besides coding, I like reading books. Here are what I have read.
+Besides writing code, I like reading books, learning about the world. Here are what I have read (or watched).
 
-- [The World is Flat (Thomas Friedman)][The World is Flat (Thomas Friedman)]
-- [Freakonomics (Steven D. Levitt & Stephen J. Dubner)][Freakonomics (Steven D. Levitt & Stephen J. Dubner)]
-- [The Five People You Meet in Heaven (Mitch Albom)][The Five People You Meet in Heaven (Mitch Albom)]
-- [Tuesdays with Morrie (Mitch Albom)][Tuesdays with Morrie (Mitch Albom)]
-- [Steve Jobs (Walter Isaacson)][Steve Jobs (Walter Isaacson)]
-- [The Power of Habit (Charles Duhigg)][The Power of Habit (Charles Duhigg)]
-- [How to Win Friends and Influence People (Dale Carnegie)][How to Win Friends and Influence People (Dale Carnegie)]
-- [The Design of Everyday Things (Don Norman)][The Design of Everyday Things (Don Norman)]
-- [Emotional Design (Don Norman)][Emotional Design (Don Norman)]
-- [Living with Complexity (Don Norman)][Living with Complexity (Don Norman)]
-- [The Mythical Man Month (Frederick Brooks)][The Mythical Man Month (Frederick Brooks)]
-- [Waltzing With Bears (Tom DeMarco & Timothy Lister)][Waltzing With Bears (Tom DeMarco & Timothy Lister)]
-- [Who Says Elephants Can't Dance? (Louis Gerstner)][Who Says Elephants Can't Dance? (Louis Gerstner)]
-- [Just For Fun (Linus Torvalds)][Just For Fun (Linus Torvalds)]
-- [Pragmatic Thinking and Learning (Andy Hunt)][Pragmatic Thinking and Learning (Andy Hunt)]
-- [Great Feuds in Science (Hal Hellman)][Great Feuds in Science (Hal Hellman)]
-- [Great Feuds in Mathematics (Hal Hellman)][Great Feuds in Mathematics (Hal Hellman)]
-- [The C Programming Language (Brian Kernighan & Dennis Ritchie)][The C Programming Language (Brian Kernighan & Dennis Ritchie)]
-- [High Performance Browser Networking (Ilya Grigorik)][High Performance Browser Networking (Ilya Grigorik)]
-- [Javascript: The Good Parts (Douglas Crockford)][Javascript: The Good Parts (Douglas Crockford)]
-- [Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)][Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)]
-- [Modern Operating Systems (Andrew Tanenbaum)][Modern Operating Systems (Andrew Tanenbaum)]
-- [Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)][Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)]
-- [Computer graphics through OpenGL (Sumanta Guha)][Computer graphics through OpenGL (Sumanta Guha)]
-- [Node.js the Right Way (Jim Wilson)][Node.js the Right Way (Jim Wilson)]
-- [The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)][The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)]
-- [Scalable And Modular Architecture For CSS (Jonathan Snook)][Scalable And Modular Architecture For CSS (Jonathan Snook)]
-- [Responsive Web Design (Ethan Marcotte)][Responsive Web Design (Ethan Marcotte)]
-- [Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)][Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)]
-- [Test Driven Development By Example (Kent Beck)][Test Driven Development By Example (Kent Beck)]
-- [3 idiots (Movie)][3 idiots (Movie)]
-- [World's Greenest Homes (TV Series)][World's Greenest Homes (TV Series)]
-- [張五常 (Steven Ng-Sheong Cheung)][張五常 (Steven Ng-Sheong Cheung)]
-- [大前研一 (Kenichi Ohmae)][大前研一 (Kenichi Ohmae)]
-- [貨幣戰爭 (宋鴻兵)][貨幣戰爭 (宋鴻兵)]
-- [心理學是什麼 (崔麗娟)][心理學是什麼 (崔麗娟)]
-- [大學之理念 (金耀基)][大學之理念 (金耀基)]
-- [IT史記 (方興東 & 王俊秀)][IT史記 (方興東 & 王俊秀)]
-- [浪潮之巔 (吳軍)][浪潮之巔 (吳軍)]
-- [數學之美 (吳軍)][數學之美 (吳軍)]
-- [打造Facebook (王淮 & 祝文讓)][打造Facebook (王淮 & 祝文讓)]
+Favourite:
+- [張五常 (Steven Ng-Sheong Cheung)]
+- [The World is Flat (Thomas Friedman)]
+- [3 idiots (Movie)]
+- [Les Miserables (Movie)]
+- [浪潮之巔 (吳軍)]
+- [數學之美 (吳軍)]
+- [The Design of Everyday Things (Don Norman)]
+- [The Power of Habit (Charles Duhigg)]
+- [Coursera: Machine Learning (Andrew Ng)]
+- [Is TDD Dead? (David Heinemeier Hansson & Kent Beck & Martin Fowler)]
+- [Coursera: Learning How to Learn (Barbara Oakley, Terrence Sejnowski)]
+
+late 2008 - mid 2010:
+- [張五常 (Steven Ng-Sheong Cheung)]
+- [The World is Flat (Thomas Friedman)]
+- [大前研一 (Kenichi Ohmae)]
+- [The Five People You Meet in Heaven (Mitch Albom)]
+- [Tuesdays with Morrie (Mitch Albom)]
+- [心理學是什麼 (崔麗娟)]
+- [World's Greenest Homes (TV Series)]
+
+late 2010 - mid 2013:
+- [3 idiots (Movie)]
+- [大學之理念 (金耀基)]
+- [貨幣戰爭 (宋鴻兵)]
+- [Freakonomics (Steven D. Levitt & Stephen J. Dubner)]
+- [Computer graphics through OpenGL (Sumanta Guha)]
+- [The Mythical Man Month (Frederick Brooks)]
+- [Waltzing With Bears (Tom DeMarco & Timothy Lister)]
+- [Who Says Elephants Can't Dance? (Louis Gerstner)]
+- [Just For Fun (Linus Torvalds)]
+- [The Last Lecture (Randy Pausch)]
+- [IT史記 (方興東 & 王俊秀)]
+- [浪潮之巔 (吳軍)]
+- [數學之美 (吳軍)]
+- [Les Miserables (Movie)]
+- [The Design of Everyday Things (Don Norman)]
+- [Emotional Design (Don Norman)]
+- [Living with Complexity (Don Norman)]
+- [Housing Design Handbook, Chinese edition (Lee Seungheon)]
+- [Great Feuds in Science (Hal Hellman)]
+- [Great Feuds in Mathematics (Hal Hellman)]
+- [The Mathematical Universe (William Dunham)]
+
+late 2013:
+- [Steve Jobs (Walter Isaacson)]
+- [The Power of Habit (Charles Duhigg)]
+- [How to Win Friends and Influence People (Dale Carnegie)]
+- [打造Facebook (王淮 & 祝文讓)]
+- [The Pragmatic Programmer: From Journeyman to Master (Andy Hunt & Dave Thomas)]
+- [The C Programming Language (Brian Kernighan & Dennis Ritchie)]
+- [High Performance Browser Networking (Ilya Grigorik)]
+- [Javascript: The Good Parts (Douglas Crockford)]
+- [Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)]
+
+early 2014 - mid 2015:
+- [Modern Operating Systems (Andrew Tanenbaum)]
+- [Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)]
+- [The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)]
+- [Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)]
+- [Coursera: Machine Learning (Andrew Ng)]
+- [Node.js the Right Way (Jim Wilson)]
+- [Scalable And Modular Architecture For CSS (Jonathan Snook)]
+- [Responsive Web Design (Ethan Marcotte)]
+- [Pragmatic Thinking and Learning (Andy Hunt)]
+- [Test Driven Development By Example (Kent Beck)]
+- [17 Equations That Changed the World (Ian Stewart)]
+- [How Google Tests Software (James Whittaker, Jason Arbon, Jeff Carollo)]
+- [The Non-Designer's Design Book (Robin Williams)]
+- [Test Driven JavaScript Development (Christian Johansen)]
+- [Git in Practice (Mike McQuaid)]
+- [ng-book (Ari Lerner)]
+- [Maintainable JavaScript (Nicholas C. Zakas)]
+- [The art of readable code (Dustin Boswell & Trevor Foucher)]
+- [Refactoring (Martin Fowler)]
+- [Is TDD Dead? (David Heinemeier Hansson & Kent Beck & Martin Fowler)]
+- [Learned Optimism (Martin Seligman)]
+- [Authentic Happiness (Martin Seligman)]
+- [What you can change and what you can't (Martin Seligman)]
+- [Coursera: Maining Massive Data Set (Jure Leskovec, Anand Rajaraman, Jeff Ullman)]
+- [Udacity: AI for Robotics (Sebastian Thrun)]
+- [Coursera: Natural Language Processing (Dan Jurafsky, Christopher Manning)]
+- [Udacity: Intro to the Design of Everyday Things (Don Norman, Kristian Simsarian, Chelsey Glasson)]
+- [How to Start a Startup (Sam Altman)]
+- [Viral Loop (Adam Penenberg)]
+
+mid 2015 - mid 2016:
+- [Coursera: Learning How to Learn (Barbara Oakley, Terrence Sejnowski)]
+- [Coursera: Functional Programming Principles in Scala (Martin Odersky)]
+- [Coursera: Principles of Reactive Programming (Martin Odersky, Erik Meijer, Roland Kuhn)]
+- [ZeroMQ - zguide (Pieter Hintjens)]
+
+<!-- Computer related books (Principles):
+
+- [The C Programming Language (Brian Kernighan & Dennis Ritchie)]
+- [Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)]
+- [Modern Operating Systems (Andrew Tanenbaum)]
+- [Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)]
+- [Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)]
+- [Computer graphics through OpenGL (Sumanta Guha)]
+- [數學之美 (吳軍)]
+
+More computer related books (Practical):
+
+- [High Performance Browser Networking (Ilya Grigorik)]
+- [Javascript: The Good Parts (Douglas Crockford)]
+- [Node.js the Right Way (Jim Wilson)]
+- [Maintainable JavaScript (Nicholas C. Zakas)]
+- [Test Driven JavaScript Development (Christian Johansen)]
+- [Git in Practice (Mike McQuaid)]
+- [ng-book (Ari Lerner)]
+- [ZeroMQ - zguide (Pieter Hintjens)]
+
+Design books:
+
+- [The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)]
+- [Scalable And Modular Architecture For CSS (Jonathan Snook)]
+- [Responsive Web Design (Ethan Marcotte)]
+- [The Design of Everyday Things (Don Norman)]
+- [Emotional Design (Don Norman)]
+- [Living with Complexity (Don Norman)]
+- [World's Greenest Homes (TV Series)]
+- [Housing Design Handbook, Chinese edition (Lee Seungheon)]
+- [The Non-Designer's Design Book (Robin Williams)]
+
+Software engineering:
+
+- [The Mythical Man Month (Frederick Brooks)]
+- [Who Says Elephants Can't Dance? (Louis Gerstner)]
+- [Waltzing With Bears (Tom DeMarco & Timothy Lister)]
+- [The Pragmatic Programmer: From Journeyman to Master (Andy Hunt & Dave Thomas)]
+- [Pragmatic Thinking and Learning (Andy Hunt)]
+- [How Google Tests Software (James Whittaker, Jason Arbon, Jeff Carollo)]
+- [Test Driven Development By Example (Kent Beck)]
+- [Refactoring (Martin Fowler)]
+- [The art of readable code (Dustin Boswell & Trevor Foucher)]
+- [Is TDD Dead? (David Heinemeier Hansson & Kent Beck & Martin Fowler)]
+
+History and biography:
+
+- [Just For Fun (Linus Torvalds)]
+- [Steve Jobs (Walter Isaacson)]
+- [IT史記 (方興東 & 王俊秀)]
+- [浪潮之巔 (吳軍)]
+- [打造Facebook (王淮 & 祝文讓)]
+- [Great Feuds in Science (Hal Hellman)]
+- [Great Feuds in Mathematics (Hal Hellman)]
+- [The Mathematical Universe (William Dunham)]
+- [17 Equations That Changed the World (Ian Stewart)]
+
+Stories:
+
+- [The Last Lecture (Randy Pausch)]
+- [The Five People You Meet in Heaven (Mitch Albom)]
+- [Tuesdays with Morrie (Mitch Albom)]
+
+Economics:
+
+- [The World is Flat (Thomas Friedman)]
+- [Freakonomics (Steven D. Levitt & Stephen J. Dubner)]
+- [大前研一 (Kenichi Ohmae)]
+- [貨幣戰爭 (宋鴻兵)]
+
+Others:
+
+- [Learned Optimism (Martin Seligman)]
+- [Authentic Happiness (Martin Seligman)]
+- [What you can change and what you can't (Martin Seligman)]
+- [大學之理念 (金耀基)]
+- [心理學是什麼 (崔麗娟)]
+- [How to Win Friends and Influence People (Dale Carnegie)]
+- [The Power of Habit (Charles Duhigg)]
+
+MOOC:
+
+- [Coursera: Machine Learning (Andrew Ng)]
+- [Coursera: Maining Massive Data Set (Jure Leskovec, Anand Rajaraman, Jeff Ullman)]
+- [Udacity: AI for Robotics (Sebastian Thrun)]
+- [Coursera: Natural Language Processing (Dan Jurafsky, Christopher Manning)]
+- [Coursera: Functional Programming Principles in Scala (Martin Odersky)]
+- [Coursera: Principles of Reactive Programming (Martin Odersky, Erik Meijer, Roland Kuhn)]
+- [Coursera: Learning How to Learn (Barbara Oakley, Terrence Sejnowski)]
+- [How to Start a Startup (Sam Altman)]
+
+All time favourite:
+
+- [張五常 (Steven Ng-Sheong Cheung)]
+- [3 idiots (Movie)]
+- [Les Miserables (Movie)] -->
 
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
 [The World is Flat (Thomas Friedman)]: http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890
 [大前研一 (Kenichi Ohmae)]: http://en.wikipedia.org/wiki/Kenichi_Ohmae
-[Freakonomics (Steven D. Levitt & Stephen J. Dubner)]: http://www.amazon.com/Freakonomics-Economist-Explores-Hidden-Everything/dp/0060731338
 [The Five People You Meet in Heaven (Mitch Albom)]: http://www.amazon.com/Five-People-You-Meet-Heaven/dp/1401308589
 [Tuesdays with Morrie (Mitch Albom)]: http://www.amazon.com/Tuesdays-Morrie-Young-Greatest-Lesson/dp/076790592X
-[貨幣戰爭 (宋鴻兵)]: http://www.amazon.cn/%E8%B4%A7%E5%B8%81%E6%88%98%E4%BA%89-%E5%AE%8B%E9%B8%BF%E5%85%B5/dp/B005OG1W98
 [心理學是什麼 (崔麗娟)]: http://www.amazon.cn/%E5%BF%83%E7%90%86%E5%AD%A6%E6%98%AF%E4%BB%80%E4%B9%88-%E5%B4%94%E4%B8%BD%E5%A8%9F/dp/B0012KE4T0
-[大學之理念 (金耀基)]: http://product.dangdang.com/20297479.html
-[3 idiots (Movie)]: http://www.amazon.com/3-Idiots-Aamir-Khan/dp/B004O0U264
 [World's Greenest Homes (TV Series)]: http://www.amazon.co.uk/Worlds-Greenest-Homes-Complete-Season/dp/B00HVQ6J9C
-[Steve Jobs (Walter Isaacson)]: http://www.amazon.com/Steve-Jobs-Walter-Isaacson/dp/1451648537
-[The Power of Habit (Charles Duhigg)]: http://www.amazon.com/Power-Habit-What-Life-Business/dp/081298160X
-[How to Win Friends and Influence People (Dale Carnegie)]: http://www.amazon.com/How-Win-Friends-Influence-People/dp/0671027034
 
-[The Design of Everyday Things (Don Norman)]: http://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654
-[Emotional Design (Don Norman)]: http://www.amazon.com/Emotional-Design-Love-Everyday-Things/dp/0465051367
-[Living with Complexity (Don Norman)]: http://www.amazon.com/Living-Complexity-Donald-Norman/dp/0262014866
+[3 idiots (Movie)]: http://www.amazon.com/3-Idiots-English-Subtitled-HD/dp/B004XYF5UE
+[大學之理念 (金耀基)]: http://product.dangdang.com/20297479.html
+[貨幣戰爭 (宋鴻兵)]: http://www.amazon.cn/%E8%B4%A7%E5%B8%81%E6%88%98%E4%BA%89-%E5%AE%8B%E9%B8%BF%E5%85%B5/dp/B005OG1W98
+[Freakonomics (Steven D. Levitt & Stephen J. Dubner)]: http://www.amazon.com/Freakonomics-Economist-Explores-Hidden-Everything/dp/0060731338
+[Computer graphics through OpenGL (Sumanta Guha)]: http://www.amazon.com/Computer-Graphics-Through-OpenGL-Experiments/dp/1439846200
 [The Mythical Man Month (Frederick Brooks)]: http://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959
 [Waltzing With Bears (Tom DeMarco & Timothy Lister)]: http://www.amazon.com/Waltzing-Bears-Managing-Software-Projects/dp/0932633609
 [Who Says Elephants Can't Dance? (Louis Gerstner)]: http://www.amazon.com/Elephants-Dance-Inside-Historic-Turnaround/dp/0060523794
 [Just For Fun (Linus Torvalds)]: http://www.amazon.com/Just-Fun-Story-Accidental-Revolutionary/dp/0066620732
-[Pragmatic Thinking and Learning (Andy Hunt)]: http://www.amazon.com/Pragmatic-Thinking-Learning-Refactor-Programmers/dp/1934356050
-
+[The Last Lecture (Randy Pausch)]: http://www.amazon.com/Last-Lecture-Randy-Pausch/dp/1401323251
 [IT史記 (方興東 & 王俊秀)]: http://product.dangdang.com/8779641.html
-[Great Feuds in Science (Hal Hellman)]: http://www.amazon.com/Great-Feuds-Science-Liveliest-Disputes/dp/0471350664
-[Great Feuds in Mathematics (Hal Hellman)]: http://www.amazon.com/Great-Feuds-Mathematics-Liveliest-Disputes/dp/0471648779
 [浪潮之巔 (吳軍)]: http://www.amazon.cn/%E6%B5%AA%E6%BD%AE%E4%B9%8B%E5%B7%85-%E5%90%B4%E5%86%9B/dp/B00D73BJWK
 [數學之美 (吳軍)]: http://www.amazon.cn/%E6%95%B0%E5%AD%A6%E4%B9%8B%E7%BE%8E-%E5%90%B4%E5%86%9B/dp/B0084ASO7E
-[打造Facebook (王淮 & 祝文讓)]: http://www.amazon.cn/%E6%89%93%E9%80%A0Facebook-%E4%BA%B2%E5%8E%86Facebook%E7%88%86%E5%8F%91%E7%9A%845%E5%B9%B4-%E7%8E%8B%E6%B7%AE/dp/B00ANI5YXW
+[Les Miserables (Movie)]: http://www.amazon.com/Miserables-HD-Hugh-Jackman/dp/B00BI5J9BC
+[The Design of Everyday Things (Don Norman)]: http://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654
+[Emotional Design (Don Norman)]: http://www.amazon.com/Emotional-Design-Love-Everyday-Things/dp/0465051367
+[Living with Complexity (Don Norman)]: http://www.amazon.com/Living-Complexity-Donald-Norman/dp/0262014866
+[Housing Design Handbook, Chinese edition (Lee Seungheon)]: http://www.books.com.tw/products/0010536606
+[Great Feuds in Science (Hal Hellman)]: http://www.amazon.com/Great-Feuds-Science-Liveliest-Disputes/dp/0471350664
+[Great Feuds in Mathematics (Hal Hellman)]: http://www.amazon.com/Great-Feuds-Mathematics-Liveliest-Disputes/dp/0471648779
+[The Mathematical Universe (William Dunham)]: http://www.amazon.com/The-Mathematical-Universe-Alphabetical-Personalities/dp/0471176613
 
+[Steve Jobs (Walter Isaacson)]: http://www.amazon.com/Steve-Jobs-Walter-Isaacson/dp/1451648537
+[The Power of Habit (Charles Duhigg)]: http://www.amazon.com/Power-Habit-What-Life-Business/dp/081298160X
+[How to Win Friends and Influence People (Dale Carnegie)]: http://www.amazon.com/How-Win-Friends-Influence-People/dp/0671027034
+[打造Facebook (王淮 & 祝文讓)]: http://www.amazon.cn/%E6%89%93%E9%80%A0Facebook-%E4%BA%B2%E5%8E%86Facebook%E7%88%86%E5%8F%91%E7%9A%845%E5%B9%B4-%E7%8E%8B%E6%B7%AE/dp/B00ANI5YXW
+[The Pragmatic Programmer: From Journeyman to Master (Andy Hunt & Dave Thomas)]: http://www.amazon.com/Pragmatic-Programmer-Journeyman-Master/dp/020161622X
 [The C Programming Language (Brian Kernighan & Dennis Ritchie)]: http://www.amazon.com/C-Programming-Language-2nd/dp/0131103628
 [High Performance Browser Networking (Ilya Grigorik)]: http://www.amazon.com/High-Performance-Browser-Networking-performance/dp/1449344763
 [Javascript: The Good Parts (Douglas Crockford)]: http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742
 [Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)]: http://www.amazon.com/Structure-Interpretation-Computer-Programs-Engineering/dp/0262510871
+
 [Modern Operating Systems (Andrew Tanenbaum)]: http://www.amazon.com/Modern-Operating-Systems-Andrew-Tanenbaum/dp/0136006639
 [Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)]: http://www.amazon.com/Introduction-Algorithms-3rd-Thomas-Cormen/dp/0262033844
-[Computer graphics through OpenGL (Sumanta Guha)]: http://www.amazon.com/Computer-Graphics-Through-OpenGL-Experiments/dp/1439846200
-[Node.js the Right Way (Jim Wilson)]: http://www.amazon.com/Node-js-Right-Way-Server-Side-JavaScript/dp/1937785734
 [The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)]: http://www.amazon.com/Zen-CSS-Design-Visual-Enlightenment/dp/0321303474
+[Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)]: http://www.amazon.com/Compilers-Principles-Techniques-Tools-2nd/dp/0321486811
+[Node.js the Right Way (Jim Wilson)]: http://www.amazon.com/Node-js-Right-Way-Server-Side-JavaScript/dp/1937785734
 [Scalable And Modular Architecture For CSS (Jonathan Snook)]: http://www.amazon.com/Scalable-Modular-Architecture-Jonathan-Snook/dp/0985632100
 [Responsive Web Design (Ethan Marcotte)]: http://www.amazon.com/Responsive-Design-Brief-People-Websites/dp/098444257X
-[Dragon Book (Alfred Aho & Monica Lam & Ravi Sethi & Jeffrey Ullman)]: http://www.amazon.com/Compilers-Principles-Techniques-Tools-2nd/dp/0321486811
+[Pragmatic Thinking and Learning (Andy Hunt)]: http://www.amazon.com/Pragmatic-Thinking-Learning-Refactor-Programmers/dp/1934356050
 [Test Driven Development By Example (Kent Beck)]: http://www.amazon.com/Test-Driven-Development-Kent-Beck/dp/0321146530
+[17 Equations That Changed the World (Ian Stewart)]: http://www.amazon.com/In-Pursuit-Unknown-Equations-Changed/dp/0465029736
+[How Google Tests Software (James Whittaker, Jason Arbon, Jeff Carollo)]: http://www.amazon.com/Google-Tests-Software-James-Whittaker/dp/0321803027
+[The Non-Designer's Design Book (Robin Williams)]: http://www.amazon.com/Non-Designers-Design-Book-4th/dp/0133966151
+[Test Driven JavaScript Development (Christian Johansen)]: http://www.amazon.com/Test-Driven-JavaScript-Development-Developers-Library/dp/0321683919
+[Git in Practice (Mike McQuaid)]: http://www.amazon.com/Git-Practice-Mike-McQuaid/dp/1617291978
+[ng-book (Ari Lerner)]: http://www.amazon.com/ng-book-The-Complete-Book-AngularJS/dp/099134460X
+[Maintainable JavaScript (Nicholas C. Zakas)]: http://www.amazon.com/Maintainable-JavaScript-Nicholas-C-Zakas/dp/1449327680
+[The art of readable code (Dustin Boswell & Trevor Foucher)]: http://www.amazon.com/Art-Readable-Code-Theory-Practice/dp/0596802293
+[Refactoring (Martin Fowler)]: http://www.amazon.com/Refactoring-Improving-Design-Existing-Code/dp/0201485672
+[Is TDD Dead? (David Heinemeier Hansson & Kent Beck & Martin Fowler)]: http://martinfowler.com/articles/is-tdd-dead/
+[Learned Optimism (Martin Seligman)]: http://www.amazon.com/Learned-Optimism-Martin-P-Seligman/dp/1442341130
+[Authentic Happiness (Martin Seligman)]: http://www.amazon.com/Authentic-Happiness-Psychology-Potential-Fulfillment/dp/0743222989
+[What you can change and what you can't (Martin Seligman)]: http://www.amazon.com/What-You-Change-Cant-Self-Improvement/dp/1400078407
+[Coursera: Machine Learning (Andrew Ng)]: https://www.coursera.org/learn/machine-learning
+[Coursera: Maining Massive Data Set (Jure Leskovec, Anand Rajaraman, Jeff Ullman)]: https://www.coursera.org/course/mmds
+[Udacity: AI for Robotics (Sebastian Thrun)]: https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373
+[Coursera: Natural Language Processing (Dan Jurafsky, Christopher Manning)]: https://www.coursera.org/course/nlp
+[Udacity: Intro to the Design of Everyday Things (Don Norman, Kristian Simsarian, Chelsey Glasson)]: https://classroom.udacity.com/courses/design101
+[How to Start a Startup (Sam Altman)]: http://startupclass.samaltman.com/lists/about/
+[Viral Loop (Adam Penenberg)]: http://www.amazon.com/Viral-Loop-Facebook-Businesses-Themselves/dp/1401323499
+
+[Coursera: Learning How to Learn (Barbara Oakley, Terrence Sejnowski)]: https://www.coursera.org/learn/learning-how-to-learn
+[Coursera: Functional Programming Principles in Scala (Martin Odersky)]: https://www.coursera.org/course/progfun
+[Coursera: Principles of Reactive Programming (Martin Odersky, Erik Meijer, Roland Kuhn)]: https://www.coursera.org/course/reactive
+[ZeroMQ - zguide (Pieter Hintjens)]: http://zguide.zeromq.org/page:all

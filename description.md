@@ -1,0 +1,1 @@
+__Hi, there! I am Leo, programmer living in Hong Kong. Currently working with my former teacher, [Dr. Wong Tsz-Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), running an [online course](http://tywong.github.io/gitbook-engg1110/) at CUHK.__

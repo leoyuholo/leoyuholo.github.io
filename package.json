@@ -1,0 +1,21 @@
+{
+  "name": "leoyuholo.github.io",
+  "version": "1.0.0",
+  "description": "home page of leoyuholo",
+  "repository": "https://github.com/leoyuholo/leoyuholo.github.io.git",
+  "homepage": "https://leoyuholo.github.io",
+  "author": "Leo Yu Ho, Lo <leoyuholo@gmail.com>",
+  "scripts": {
+    "build": "jade --obj basicinfo.json index.jade",
+    "watch": "jade --obj basicinfo.json --watch index.jade",
+    "lite": "lite-server",
+    "dev": "concurrently \"npm run watch\" \"npm run lite\""
+  },
+  "devDependencies": {
+    "concurrently": "^2.0.0",
+    "jade": "^1.11.0",
+    "lite-server": "^2.2.0",
+    "marked": "^0.3.5",
+    "stylus": "^0.54.5"
+  }
+}
