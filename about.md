@@ -1,6 +1,6 @@
 Besides writing code, I like reading books, learning about the world. Here are what I have read (or watched).
 
-Favourite:
+All Time Favourite:
 - [張五常 (Steven Ng-Sheong Cheung)]
 - [The World is Flat (Thomas Friedman)]
 - [3 idiots (Movie)]
@@ -13,7 +13,7 @@ Favourite:
 - [Is TDD Dead? (David Heinemeier Hansson & Kent Beck & Martin Fowler)]
 - [Coursera: Learning How to Learn (Barbara Oakley, Terrence Sejnowski)]
 
-late 2008 - mid 2010:
+During secondary school (late 2008 - mid 2010):
 - [張五常 (Steven Ng-Sheong Cheung)]
 - [The World is Flat (Thomas Friedman)]
 - [大前研一 (Kenichi Ohmae)]
@@ -22,7 +22,7 @@ late 2008 - mid 2010:
 - [心理學是什麼 (崔麗娟)]
 - [World's Greenest Homes (TV Series)]
 
-late 2010 - mid 2013:
+During undergraduate studies (late 2010 - mid 2013):
 - [3 idiots (Movie)]
 - [大學之理念 (金耀基)]
 - [貨幣戰爭 (宋鴻兵)]
@@ -45,7 +45,7 @@ late 2010 - mid 2013:
 - [Great Feuds in Mathematics (Hal Hellman)]
 - [The Mathematical Universe (William Dunham)]
 
-late 2013:
+During 1st Job (late 2013):
 - [Steve Jobs (Walter Isaacson)]
 - [The Power of Habit (Charles Duhigg)]
 - [How to Win Friends and Influence People (Dale Carnegie)]
@@ -56,7 +56,7 @@ late 2013:
 - [Javascript: The Good Parts (Douglas Crockford)]
 - [Structure and Interpretation of Computer Programs (Harold Abelson & Gerald Jay Sussman & Julie Sussman)]
 
-early 2014 - mid 2015:
+During break (early 2014 - mid 2015):
 - [Modern Operating Systems (Andrew Tanenbaum)]
 - [Introduction To Algorithms (Thomas Cormen & Charles Leiserson & Ronald Rivest & Clifford Stein)]
 - [The Zen Of CSS Design Visual Enlightenment (Dave Shea & Molly Holzschlag)]
@@ -87,7 +87,7 @@ early 2014 - mid 2015:
 - [How to Start a Startup (Sam Altman)]
 - [Viral Loop (Adam Penenberg)]
 
-mid 2015 - mid 2016:
+During work at CUHK (mid 2015 - mid 2016):
 - [Coursera: Learning How to Learn (Barbara Oakley, Terrence Sejnowski)]
 - [Coursera: Functional Programming Principles in Scala (Martin Odersky)]
 - [Coursera: Principles of Reactive Programming (Martin Odersky, Erik Meijer, Roland Kuhn)]
