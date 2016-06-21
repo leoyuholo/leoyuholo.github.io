@@ -1,4 +1,6 @@
-Besides writing code, I like reading books, learning about the world. Here are what I have read (or watched).
+I read a lot. I love the feeling of knowing more about this world.
+
+Below is my self-tracking list.
 
 All Time Favourite:
 - [張五常 (Steven Ng-Sheong Cheung)]
@@ -80,7 +82,7 @@ During break (early 2014 - mid 2015):
 - [Learned Optimism (Martin Seligman)]
 - [Authentic Happiness (Martin Seligman)]
 - [What you can change and what you can't (Martin Seligman)]
-- [Coursera: Maining Massive Data Set (Jure Leskovec, Anand Rajaraman, Jeff Ullman)]
+- [Coursera: Mining Massive Datasets (Jeff Ullman, Anand Rajaraman, Jure Leskovec)]
 - [Udacity: AI for Robotics (Sebastian Thrun)]
 - [Coursera: Natural Language Processing (Dan Jurafsky, Christopher Manning)]
 - [Udacity: Intro to the Design of Everyday Things (Don Norman, Kristian Simsarian, Chelsey Glasson)]
@@ -92,6 +94,9 @@ During work at CUHK (mid 2015 - mid 2016):
 - [Coursera: Functional Programming Principles in Scala (Martin Odersky)]
 - [Coursera: Principles of Reactive Programming (Martin Odersky, Erik Meijer, Roland Kuhn)]
 - [ZeroMQ - zguide (Pieter Hintjens)]
+- [Neural Networks and Deep Learning (Michael Nielsen)]
+- [Coursera: Calculus One (Jim Fowler)]
+- [Coursera: Coding the Matrix (Philip Klein)]
 
 <!-- Computer related books (Principles):
 
@@ -177,7 +182,7 @@ Others:
 MOOC:
 
 - [Coursera: Machine Learning (Andrew Ng)]
-- [Coursera: Maining Massive Data Set (Jure Leskovec, Anand Rajaraman, Jeff Ullman)]
+- [Coursera: Mining Massive Datasets (Jeff Ullman, Anand Rajaraman, Jure Leskovec)]
 - [Udacity: AI for Robotics (Sebastian Thrun)]
 - [Coursera: Natural Language Processing (Dan Jurafsky, Christopher Manning)]
 - [Coursera: Functional Programming Principles in Scala (Martin Odersky)]
@@ -254,7 +259,7 @@ All time favourite:
 [Authentic Happiness (Martin Seligman)]: http://www.amazon.com/Authentic-Happiness-Psychology-Potential-Fulfillment/dp/0743222989
 [What you can change and what you can't (Martin Seligman)]: http://www.amazon.com/What-You-Change-Cant-Self-Improvement/dp/1400078407
 [Coursera: Machine Learning (Andrew Ng)]: https://www.coursera.org/learn/machine-learning
-[Coursera: Maining Massive Data Set (Jure Leskovec, Anand Rajaraman, Jeff Ullman)]: https://www.coursera.org/course/mmds
+[Coursera: Mining Massive Datasets (Jeff Ullman, Anand Rajaraman, Jure Leskovec)]: https://www.coursera.org/course/mmds
 [Udacity: AI for Robotics (Sebastian Thrun)]: https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373
 [Coursera: Natural Language Processing (Dan Jurafsky, Christopher Manning)]: https://www.coursera.org/course/nlp
 [Udacity: Intro to the Design of Everyday Things (Don Norman, Kristian Simsarian, Chelsey Glasson)]: https://classroom.udacity.com/courses/design101
@@ -265,3 +270,6 @@ All time favourite:
 [Coursera: Functional Programming Principles in Scala (Martin Odersky)]: https://www.coursera.org/course/progfun
 [Coursera: Principles of Reactive Programming (Martin Odersky, Erik Meijer, Roland Kuhn)]: https://www.coursera.org/course/reactive
 [ZeroMQ - zguide (Pieter Hintjens)]: http://zguide.zeromq.org/page:all
+[Neural Networks and Deep Learning (Michael Nielsen)]: http://neuralnetworksanddeeplearning.com/index.html
+[Coursera: Calculus One (Jim Fowler)]: https://www.coursera.org/learn/calculus1
+[Coursera: Coding the Matrix (Philip Klein)]: https://www.coursera.org/course/matrix

@@ -1,16 +1,16 @@
 ### Assistant of [ENGG1110 Online Course](http://tywong.github.io/gitbook-engg1110/) at CUHK, mid 2015 - mid 2016
-> Online course taught by [Dr. Wong Tsz-Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), including [course materials (gitbook)](http://tywong.github.io/gitbook-engg1110/), assignments ([codeSubmit](https://github.com/leoyuholo/codesubmit)) and project ([aimole](https://github.com/leoyuholo/aimole))
+> Online course taught by [Dr. Wong Tsz Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), including [course materials (gitbook)](http://tywong.github.io/gitbook-engg1110/), assignments ([codeSubmit](https://github.com/leoyuholo/codesubmit)) and project ([aimole](https://github.com/leoyuholo/aimole))
 
-### aimole (Game AI Competition Platform), early 2016
-> Docker, Node.js, Coffeescript, Angular.js, Python[1], React.js[1] [[GitHub]](https://github.com/leoyuholo/aimole) [1] used in the project by teammates but not by me
+### aimole (Game playing AI Competition Platform), early 2016
+> Docker, Node.js, Coffeescript, Angular.js [[GitHub]](https://github.com/leoyuholo/aimole)
 
 ### codeSubmit (Online Judge for ENGG1110), late 2015
 > Docker, Node.js, Coffeescript, Angular.js [[GitHub]](https://github.com/leoyuholo/codesubmit)
 
-### Rumours Hub (Machine Learning Side Project), early 2015
+### Rumours Hub (Machine Learning Project), early 2015
 > Weka, Node.js, Coffeescript, Angular.js [[Demo]](http://rumourshub.com)
 
-### Auth (Node.js Practice), mid 2014
+<!-- ### Auth (Node.js Practice), mid 2014
 > Javascript, Node.js [[GitHub]](https://github.com/leoyuholo/auth)
 
 ### This page (Static Page, Responsive Web Design Practice), mid 2014
@@ -56,4 +56,4 @@
 ### Graduated from Secondary School, [P.L.K. Vicwood K.T.Chong Sixth Form College](http://www.sfc-plk.edu.hk/), 2008 - 2010
 
 ### Sports Day Manager (HKALE Public Exam Course Work), early 2010
-> Visual Basic, MySQL [[GitHub]](https://github.com/leoyuholo/sportsdaymanager)
+> Visual Basic, MySQL [[GitHub]](https://github.com/leoyuholo/sportsdaymanager) -->
