@@ -95,7 +95,7 @@ h2
 		width 10em
 		margin inherit
 
-.contact-email, .contact-github
+.contact-email, .contact-github, .contact-angellist
 	padding-top 3.3em
 	background-repeat no-repeat
 	background-position center top
@@ -107,6 +107,9 @@ h2
 
 .contact-github
 	background-image url("github.png")
-	
+
+.contact-angellist
+	background-image url("angellist.png")
+
 .contact-gform > a
 	font-style italic

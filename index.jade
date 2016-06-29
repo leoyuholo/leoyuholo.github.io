@@ -29,11 +29,14 @@ html
 						if _.contacts.github
 							.contact-github
 								a(target="_blank", href="https://github.com/" + _.contacts.github)= "github/" + _.contacts.github
+						if _.contacts.angellist
+							.contact-angellist
+								a(target="_blank", href="https://angel.co/" + _.contacts.angellist)= "angel.co/" + _.contacts.angellist
 						if _.contacts.email
 							.contact-email= _.contacts.email
-						if _.contacts.gform
-							.contact-gform
-								a(target="_blank", href=_.contacts.gform.href)= _.contacts.gform.text
+						//- if _.contacts.gform
+						//- 	.contact-gform
+						//- 		a(target="_blank", href=_.contacts.gform.href)= _.contacts.gform.text
 			.l-row#previous
 				.l-row-header#previous-header
 					h2 Previous
