@@ -2,10 +2,10 @@
 > Online course taught by my former teacher [Dr. Wong Tsz Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), including [course materials (gitbook)](http://tywong.github.io/gitbook-engg1110/), assignments ([codeSubmit](https://github.com/leoyuholo/codesubmit)) and project ([aimole](https://github.com/leoyuholo/aimole))
 
 ### aimole (Competition Platform for Game Playing AI), early 2016
-> Docker, Node.js, Coffeescript, Angular.js [[GitHub]](https://github.com/leoyuholo/aimole)
+> Node.js, CoffeeScript, AngularJS, Docker [[GitHub]](https://github.com/leoyuholo/aimole)
 
 ### codeSubmit (Online Judge for ENGG1110), late 2015
-> Docker, Node.js, Coffeescript, Angular.js [[GitHub]](https://github.com/leoyuholo/codesubmit)
+> Node.js, CoffeeScript, AngularJS, Docker [[GitHub]](https://github.com/leoyuholo/codesubmit)
 
 ### Rumours Hub (Machine Learning Project), early 2015
 > Extracting information from football transfer news using techniques learned from Andrew Ng's Machine Learning Course on Coursera [[Demo]](http://rumourshub.com)
