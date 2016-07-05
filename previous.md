@@ -4,7 +4,7 @@
 ### aimole (Competition Platform for Game Playing AI), early 2016
 > Node.js, CoffeeScript, AngularJS, Docker [[GitHub]](https://github.com/leoyuholo/aimole)
 
-### codeSubmit (Online Judge for ENGG1110), late 2015
+### codeSubmit (Programming Assignment Online Judge), late 2015
 > Node.js, CoffeeScript, AngularJS, Docker [[GitHub]](https://github.com/leoyuholo/codesubmit)
 
 ### Rumours Hub (Machine Learning Project), early 2015
