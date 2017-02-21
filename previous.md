@@ -1,3 +1,5 @@
+### Software Engineer at [Lamplight Analytics](https://www.lamplight.me), mid 2016 - early 2017
+
 ### Assistant of [ENGG1110 Online Course](http://tywong.github.io/gitbook-engg1110/) at CUHK, mid 2015 - mid 2016
 > Online course taught by my former teacher [Dr. Wong Tsz Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), including [course materials (gitbook)](http://tywong.github.io/gitbook-engg1110/), assignments ([codeSubmit](https://github.com/leoyuholo/codesubmit)) and project ([aimole](https://github.com/leoyuholo/aimole))
 
