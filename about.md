@@ -84,7 +84,7 @@ During break (early 2014 - mid 2015):
 - [Coursera: Mining Massive Datasets (Jeff Ullman & Anand Rajaraman & Jure Leskovec)]
 - [Udacity: AI for Robotics (Sebastian Thrun)]
 - [Coursera: Natural Language Processing (Dan Jurafsky & Christopher Manning)]
-- [Write101x English Grammar and Style (Roslyn Petelin & Amber Gwynne & Catherine Blake & Dakoda Barker & James Blake)]
+- [edX: Write101x English Grammar and Style (Roslyn Petelin & Amber Gwynne & Catherine Blake & Dakoda Barker & James Blake)]
 - [How to Learn Math: For Students (Jo Boaler)]
 - [Udacity: Intro to the Design of Everyday Things (Don Norman & Kristian Simsarian & Chelsey Glasson)]
 - [How to Start a Startup (Sam Altman)]
@@ -103,11 +103,27 @@ During work at Lamplight Analytics (mid 2016 - early 2017):
 - [松本行弘的程序世界 (Yukihiro Matsumoto)]
 - [How Google Works (Eric Schmidt & Jonathan Rosenberg)]
 - [Coursera: Calculus Two: Sequences and Series (Jim Fowler)]
+- [Coursera: Stanford Introduction to Food and Health (Maya Adam)]
+- [Coursera: Child Nutrition and Cooking (Maya Adam)]
 - [Hackers & Painters (Paul Graham)]
 - [Zero to One (Peter Thiel)]
 - [文明之光 (吳軍)]
 - [硅谷之謎 (吳軍)]
 - [智能時代 (吳軍)]
+
+- [Iptables Tutorial (Oskar Andreasson)]
+- [大學之路 (吳軍)]
+- [Coursera: Stories of Infection (Maya Adam)]
+- [The Elements of Investing (Burton Malkiel & Charles D. Ellis)]
+- [Frogs into Princes (Richard Bandler)]
+- [Khan Academy: The World of Math]
+- [Introduction to Mathematical Thinking (Keith Devlin)]
+
+During work at HKUST (mid 2017 - current):
+- [edX: Applications of Linear Algebra (Tim Chartier)]
+- [Coursera: Deep Learning (Andrew Ng)]
+- [Coursera: Neural Networks for Machine Learning (Geoffrey Hinton)]
+
 
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
 [The World is Flat (Thomas Friedman)]: http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890
@@ -175,7 +191,7 @@ During work at Lamplight Analytics (mid 2016 - early 2017):
 [Coursera: Machine Learning (Andrew Ng)]: https://www.coursera.org/learn/machine-learning
 [Coursera: Mining Massive Datasets (Jeff Ullman & Anand Rajaraman & Jure Leskovec)]: https://www.coursera.org/course/mmds
 [Udacity: AI for Robotics (Sebastian Thrun)]: https://www.udacity.com/course/artificial-intelligence-for-robotics--cs373
-[Write101x English Grammar and Style (Roslyn Petelin & Amber Gwynne & Catherine Blake & Dakoda Barker & James Blake)]: https://courses.edx.org/courses/UQx/Write101x/3T2014/info
+[edX: Write101x English Grammar and Style (Roslyn Petelin & Amber Gwynne & Catherine Blake & Dakoda Barker & James Blake)]: https://courses.edx.org/courses/UQx/Write101x/3T2014/info
 [How to Learn Math: For Students (Jo Boaler)]: http://online.stanford.edu/course/how-to-learn-math
 [Coursera: Natural Language Processing (Dan Jurafsky & Christopher Manning)]: https://www.coursera.org/course/nlp
 [Udacity: Intro to the Design of Everyday Things (Don Norman & Kristian Simsarian & Chelsey Glasson)]: https://classroom.udacity.com/courses/design101
@@ -198,3 +214,16 @@ During work at Lamplight Analytics (mid 2016 - early 2017):
 [Zero to One (Peter Thiel)]: https://www.amazon.com/Zero-One-Notes-Startups-Future/dp/0804139296
 [硅谷之謎 (吳軍)]: https://www.amazon.cn/%E5%9B%BE%E4%B9%A6/dp/B01838I4ZI
 [智能時代 (吳軍)]: https://www.amazon.cn/%E5%9B%BE%E4%B9%A6/dp/B01L8BZ3TC
+[Coursera: Stanford Introduction to Food and Health (Maya Adam)]: https://www.coursera.org/learn/food-and-health
+[Coursera: Child Nutrition and Cooking (Maya Adam)]: https://www.coursera.org/learn/childnutrition
+
+[Iptables Tutorial (Oskar Andreasson)]: https://www.frozentux.net/iptables-tutorial/iptables-tutorial.html
+[大學之路 (吳軍)]: https://www.amazon.cn/%E5%9B%BE%E4%B9%A6/dp/B013AL2JZE
+[Coursera: Stories of Infection (Maya Adam)]: https://www.coursera.org/learn/stories-of-infection
+[The Elements of Investing (Burton Malkiel & Charles D. Ellis)]: https://www.amazon.com/Elements-Investing-Lessons-Every-Investor/dp/1118484878
+[Frogs into Princes (Richard Bandler)]: https://www.amazon.com/Frogs-into-Princes-Linguistic-Programming/dp/0911226192
+[Khan Academy: The World of Math]: https://www.khanacademy.org/mission/math
+[Introduction to Mathematical Thinking (Keith Devlin)]: https://www.coursera.org/learn/mathematical-thinking
+[edX: Applications of Linear Algebra (Tim Chartier)]: https://courses.edx.org/courses/DavidsonX/D003x.2/2T2015/course/
+[Coursera: Deep Learning (Andrew Ng)]: https://www.coursera.org/specializations/deep-learning
+[Coursera: Neural Networks for Machine Learning (Geoffrey Hinton)]: https://www.coursera.org/learn/neural-networks

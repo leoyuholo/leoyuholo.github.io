@@ -1,17 +1,23 @@
-### Software Engineer at [Lamplight Analytics](https://www.lamplight.me), mid 2016 - early 2017
-> Responsible for building scalable and reliable data acquisition backend for social media analysis.
+### Research Assistant at [VisLab](http://vis.cse.ust.hk/) of HKUST, mid 2017 - current
+> [VisLab](http://vis.cse.ust.hk/) is a research group lead by [Prof. Huamin Qu](http://huamin.org/). I am responsible for developing VisMooc project, an exciting project on data visualization for all aspects of Massive Open Online Course.
 
-### Assistant of [ENGG1110 Online Course](http://tywong.github.io/gitbook-engg1110/) at CUHK, mid 2015 - mid 2016
-> Online course taught by my former teacher [Dr. Wong Tsz Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), including [course materials (gitbook)](http://tywong.github.io/gitbook-engg1110/), assignments ([codeSubmit](https://github.com/leoyuholo/codesubmit)) and project ([aimole](https://github.com/leoyuholo/aimole))
+### Software Engineer at [Lamplight Analytics (closed)](https://en.wikipedia.org/wiki/Lamplight_Analytics), mid 2016 - early 2017
+> Lamplight Analytics is a startup collects data from social media, analyses and spots influencers. I am responsible for building scalable and reliable data acquisition backend to support the analysis.
 
-### aimole (Competition Platform for Game Playing AI), early 2016
-> Node.js, CoffeeScript, AngularJS, Docker [[GitHub]](https://github.com/leoyuholo/aimole)
+### Software Engineer of [ENGG1110 Online Course](http://tywong.github.io/gitbook-engg1110/) at CUHK, mid 2015 - mid 2016
+> I am the engineer of the online course taught by my former teacher [Dr. Wong Tsz Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), including [course materials (gitbook)](http://tywong.github.io/gitbook-engg1110/), assignments ([codeSubmit](https://github.com/leoyuholo/codesubmit)) and project ([aimole](https://github.com/leoyuholo/aimole))
 
-### codeSubmit (Programming Assignment Online Judge), late 2015
-> Node.js, CoffeeScript, AngularJS, Docker [[GitHub]](https://github.com/leoyuholo/codesubmit)
+### aimole, early 2016
+> aimole is a competition platform for game playing AI. Students compete on the leaderboard by writing bots to play against each other. We have developed two games, [Othello](https://github.com/ymcatar/aimole-othello) and [2048](https://github.com/jjanicechen/aimole-2048). [[GitHub]](https://github.com/leoyuholo/aimole)
+
+### codeSubmit, late 2015
+> codeSubmit is a programming assignment online judge. Students can directly do coding on web, run their code and get feedback immediately. [[GitHub]](https://github.com/leoyuholo/codesubmit)
 
 ### Rumours Hub (Machine Learning Project), early 2015
-> Extracting information from football transfer news using techniques learned from Andrew Ng's Machine Learning Course on Coursera [[Demo]](http://rumourshub.com)
+> Rumours Hub is a maching learning project to extract information from football transfer news using techniques learned from Andrew Ng's Machine Learning Course on Coursera [[Demo]](http://rumourshub.com)
+
+### Software Engineer of Mobigator Technology Group, mid 2013 - early 2014
+> Mobigator is a healthcare management software consulting firm. I am responsible for software development of communicable disease information system, host by the Centre for Health Protection of Hong Kong Government.
 
 <!--
 ### Auth (Node.js Practice), mid 2014

@@ -95,7 +95,7 @@ h2
 		width 10em
 		margin inherit
 
-.contact-email, .contact-github, .contact-angellist
+.contact-email, .contact-github, .contact-angellist, .contact-linkedin
 	padding-top 3.3em
 	background-repeat no-repeat
 	background-position center top
@@ -113,3 +113,6 @@ h2
 
 .contact-gform > a
 	font-style italic
+
+.contact-linkedin
+	background-image url("linkedin.png")

@@ -4,10 +4,11 @@
 	"contacts": {
 		"email": "leoyuholo@gmail.com",
 		"github": "leoyuholo",
-		"angellist": "leoyuholo",
-		"gform": {
-			"href": "https://docs.google.com/forms/d/1TDZ7tkW370LQs_EGpHtjA6OYN2MhTB2Na3pt6NXSFCw/viewform?usp=send_form",
-			"text": "Or click here to leave me a message"
-		}
+    "angellist": "leoyuholo",
+    "gform": {
+      "href": "https://docs.google.com/forms/d/1TDZ7tkW370LQs_EGpHtjA6OYN2MhTB2Na3pt6NXSFCw/viewform?usp=send_form",
+      "text": "Or click here to leave me a message"
+    },
+		"linkedin": "leoyuholo"
 	}
 }
