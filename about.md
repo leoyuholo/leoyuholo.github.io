@@ -13,21 +13,29 @@ All Time Favourite:
 - [Coursera: Machine Learning (Andrew Ng)]
 - [Coursera: Learning How to Learn (Barbara Oakley & Terrence Sejnowski)]
 
-During secondary school (late 2008 - mid 2010):
+During secondary school at P.L.K. Vicwood K.T.Chong Sixth Form College (late 2008 - mid 2010):
 - [張五常 (Steven Ng-Sheong Cheung)]
 - [The World is Flat (Thomas Friedman)]
 - [大前研一 (Kenichi Ohmae)]
 - [百年大學演講精華 (蔡元培,魯迅,胡適,林語堂,龍應台等)]
+- [唐山大地震 (錢鋼)]
+- [棋王 (阿城)]
+- [論語感悟 (于丹)]
+- [論語心得 (于丹)]
 - [The Five People You Meet in Heaven (Mitch Albom)]
 - [Tuesdays with Morrie (Mitch Albom)]
 - [心理學是什麼 (崔麗娟)]
 - [World's Greenest Homes (TV Series)]
 
-During undergraduate studies (mid 2010 - mid 2013):
+During undergraduate studies at CUHK (mid 2010 - mid 2013):
 - [3 idiots (Movie)]
 - [大學之理念 (金耀基)]
+- [神鵰俠侣 (金庸)]
+- [三國演義 (羅貫中)]
 - [貨幣戰爭 (宋鴻兵)]
+- [生活在經濟中 (王玉霞)]
 - [Freakonomics (Steven D. Levitt & Stephen J. Dubner)]
+- [Superfreakonomics (Steven D. Levitt & Stephen J. Dubner)]
 - [Computer graphics through OpenGL (Sumanta Guha)]
 - [The Mythical Man Month (Frederick Brooks)]
 - [Waltzing With Bears (Tom DeMarco & Timothy Lister)]
@@ -46,7 +54,7 @@ During undergraduate studies (mid 2010 - mid 2013):
 - [Great Feuds in Mathematics (Hal Hellman)]
 - [The Mathematical Universe (William Dunham)]
 
-During 1st Job (mid 2013 - early 2014):
+During work at Mobigator Technology Group (mid 2013 - early 2014):
 - [Steve Jobs (Walter Isaacson)]
 - [The Power of Habit (Charles Duhigg)]
 - [How to Win Friends and Influence People (Dale Carnegie)]
@@ -102,6 +110,7 @@ During work at CUHK (mid 2015 - mid 2016):
 
 During work at Lamplight Analytics (mid 2016 - early 2017):
 - [松本行弘的程序世界 (Yukihiro Matsumoto)]
+- [Microservices Resource Guide (Martin Fowler)]
 - [How Google Works (Eric Schmidt & Jonathan Rosenberg)]
 - [Coursera: Calculus Two: Sequences and Series (Jim Fowler)]
 - [Coursera: Stanford Introduction to Food and Health (Maya Adam)]
@@ -131,6 +140,10 @@ During work at HKUST (mid 2017 - current):
 [The World is Flat (Thomas Friedman)]: http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890
 [大前研一 (Kenichi Ohmae)]: http://en.wikipedia.org/wiki/Kenichi_Ohmae
 [百年大學演講精華 (蔡元培,魯迅,胡適,林語堂,龍應台等)]: http://www.books.com.tw/products/0010220546
+[唐山大地震 (錢鋼)]: https://www.amazon.cn/%E5%94%90%E5%B1%B1%E5%A4%A7%E5%9C%B0%E9%9C%87-%E9%92%B1%E9%92%A2/dp/B001172YYQ
+[棋王 (阿城)]: https://zh.wikipedia.org/wiki/%E6%A3%8B%E7%8E%8B_(%E9%98%BF%E5%9F%8E%E5%B0%8F%E8%AF%B4)
+[論語感悟 (于丹)]: https://www.amazon.cn/%E4%BA%8E%E4%B8%B9-%E8%AE%BA%E8%AF%AD-%E6%84%9F%E6%82%9F-%E4%BA%8E%E4%B8%B9/dp/B0016AKIXC
+[論語心得 (于丹)]: https://www.amazon.cn/%E4%BA%8E%E4%B8%B9%E8%AE%BA%E8%AF%AD%E5%BF%83%E5%BE%97-%E4%BA%8E%E4%B8%B9/dp/B0011CGKPK
 [The Five People You Meet in Heaven (Mitch Albom)]: http://www.amazon.com/Five-People-You-Meet-Heaven/dp/1401308589
 [Tuesdays with Morrie (Mitch Albom)]: http://www.amazon.com/Tuesdays-Morrie-Young-Greatest-Lesson/dp/076790592X
 [心理學是什麼 (崔麗娟)]: http://www.amazon.cn/%E5%BF%83%E7%90%86%E5%AD%A6%E6%98%AF%E4%BB%80%E4%B9%88-%E5%B4%94%E4%B8%BD%E5%A8%9F/dp/B0012KE4T0
@@ -138,8 +151,12 @@ During work at HKUST (mid 2017 - current):
 
 [3 idiots (Movie)]: http://www.amazon.com/3-Idiots-English-Subtitled-HD/dp/B004XYF5UE
 [大學之理念 (金耀基)]: http://product.dangdang.com/20297479.html
+[神鵰俠侣 (金庸)]: https://zh.wikipedia.org/wiki/%E7%A5%9E%E9%B5%B0%E4%BF%A0%E4%BE%B6
+[三國演義 (羅貫中)]: https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89
 [貨幣戰爭 (宋鴻兵)]: http://www.amazon.cn/%E8%B4%A7%E5%B8%81%E6%88%98%E4%BA%89-%E5%AE%8B%E9%B8%BF%E5%85%B5/dp/B005OG1W98
+[生活在經濟中 (王玉霞)]: https://www.amazon.cn/%E7%94%9F%E6%B4%BB%E5%9C%A8%E7%BB%8F%E6%B5%8E%E4%B8%AD-%E7%8E%8B%E7%8E%89%E9%9C%9E/dp/B0018NIBEU
 [Freakonomics (Steven D. Levitt & Stephen J. Dubner)]: http://www.amazon.com/Freakonomics-Economist-Explores-Hidden-Everything/dp/0060731338
+[Superfreakonomics (Steven D. Levitt & Stephen J. Dubner)]: https://www.amazon.com/SuperFreakonomics-Cooling-Patriotic-Prostitutes-Insurance/dp/0060889586
 [Computer graphics through OpenGL (Sumanta Guha)]: http://www.amazon.com/Computer-Graphics-Through-OpenGL-Experiments/dp/1439846200
 [The Mythical Man Month (Frederick Brooks)]: http://www.amazon.com/Mythical-Man-Month-Software-Engineering-Anniversary/dp/0201835959
 [Waltzing With Bears (Tom DeMarco & Timothy Lister)]: http://www.amazon.com/Waltzing-Bears-Managing-Software-Projects/dp/0932633609
@@ -210,6 +227,7 @@ During work at HKUST (mid 2017 - current):
 [Coursera: Calculus One (Jim Fowler)]: https://www.coursera.org/learn/calculus1
 
 [松本行弘的程序世界 (Yukihiro Matsumoto)]: http://www.books.com.tw/products/CN10794891
+[Microservices Resource Guide (Martin Fowler)]: https://martinfowler.com/microservices/
 [How Google Works (Eric Schmidt & Jonathan Rosenberg)]: https://www.amazon.com/How-Google-Works-Eric-Schmidt/dp/1455582344
 [Coursera: Calculus Two: Sequences and Series (Jim Fowler)]: https://www.coursera.org/learn/advanced-calculus
 [Hackers & Painters (Paul Graham)]: https://www.amazon.com/Hackers-Painters-Big-Ideas-Computer/dp/1449389554
@@ -227,6 +245,7 @@ During work at HKUST (mid 2017 - current):
 [Frogs into Princes (Richard Bandler)]: https://www.amazon.com/Frogs-into-Princes-Linguistic-Programming/dp/0911226192
 [Khan Academy: The World of Math]: https://www.khanacademy.org/mission/math
 [Introduction to Mathematical Thinking (Keith Devlin)]: https://www.coursera.org/learn/mathematical-thinking
+
 [edX: Applications of Linear Algebra (Tim Chartier)]: https://courses.edx.org/courses/DavidsonX/D003x.2/2T2015/course/
 [Coursera: Deep Learning (Andrew Ng)]: https://www.coursera.org/specializations/deep-learning
 [Coursera: Neural Networks for Machine Learning (Geoffrey Hinton)]: https://www.coursera.org/learn/neural-networks

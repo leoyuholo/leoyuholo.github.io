@@ -5,7 +5,7 @@
 > Lamplight Analytics is a startup collects data from social media, analyses and spots influencers. I am responsible for building scalable and reliable data acquisition backend to support the analysis.
 
 ### Software Engineer of [ENGG1110 Online Course](http://tywong.github.io/gitbook-engg1110/) at CUHK, mid 2015 - mid 2016
-> I am the engineer of the online course taught by my former teacher [Dr. Wong Tsz Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), including [course materials (gitbook)](http://tywong.github.io/gitbook-engg1110/), assignments ([codeSubmit](https://github.com/leoyuholo/codesubmit)) and project ([aimole](https://github.com/leoyuholo/aimole))
+> I am the engineer of the online course taught by my former teacher [Dr. Wong Tsz Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), including [course materials (gitbook)](http://tywong.github.io/gitbook-engg1110/), assignments (supported by [codeSubmit](https://github.com/leoyuholo/codesubmit)) and project (supported by [aimole](https://github.com/leoyuholo/aimole))
 
 ### aimole, early 2016
 > aimole is a competition platform for game playing AI. Students compete on the leaderboard by writing bots to play against each other. We have developed two games, [Othello](https://github.com/ymcatar/aimole-othello) and [2048](https://github.com/jjanicechen/aimole-2048). [[GitHub]](https://github.com/leoyuholo/aimole)
@@ -13,7 +13,7 @@
 ### codeSubmit, late 2015
 > codeSubmit is a programming assignment online judge. Students can directly do coding on web, run their code and get feedback immediately. [[GitHub]](https://github.com/leoyuholo/codesubmit)
 
-### Rumours Hub (Machine Learning Project), early 2015
+### Rumours Hub, early 2015
 > Rumours Hub is a maching learning project to extract information from football transfer news using techniques learned from Andrew Ng's Machine Learning Course on Coursera [[Demo]](http://rumourshub.com)
 
 ### Software Engineer of Mobigator Technology Group, mid 2013 - early 2014
