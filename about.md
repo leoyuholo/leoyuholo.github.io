@@ -17,6 +17,7 @@ During secondary school (late 2008 - mid 2010):
 - [張五常 (Steven Ng-Sheong Cheung)]
 - [The World is Flat (Thomas Friedman)]
 - [大前研一 (Kenichi Ohmae)]
+- [百年大學演講精華 (蔡元培,魯迅,胡適,林語堂,龍應台等)]
 - [The Five People You Meet in Heaven (Mitch Albom)]
 - [Tuesdays with Morrie (Mitch Albom)]
 - [心理學是什麼 (崔麗娟)]
@@ -111,6 +112,7 @@ During work at Lamplight Analytics (mid 2016 - early 2017):
 - [硅谷之謎 (吳軍)]
 - [智能時代 (吳軍)]
 
+During break (early 2017 - mid 2017):
 - [Iptables Tutorial (Oskar Andreasson)]
 - [大學之路 (吳軍)]
 - [Coursera: Stories of Infection (Maya Adam)]
@@ -128,6 +130,7 @@ During work at HKUST (mid 2017 - current):
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
 [The World is Flat (Thomas Friedman)]: http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890
 [大前研一 (Kenichi Ohmae)]: http://en.wikipedia.org/wiki/Kenichi_Ohmae
+[百年大學演講精華 (蔡元培,魯迅,胡適,林語堂,龍應台等)]: http://www.books.com.tw/products/0010220546
 [The Five People You Meet in Heaven (Mitch Albom)]: http://www.amazon.com/Five-People-You-Meet-Heaven/dp/1401308589
 [Tuesdays with Morrie (Mitch Albom)]: http://www.amazon.com/Tuesdays-Morrie-Young-Greatest-Lesson/dp/076790592X
 [心理學是什麼 (崔麗娟)]: http://www.amazon.cn/%E5%BF%83%E7%90%86%E5%AD%A6%E6%98%AF%E4%BB%80%E4%B9%88-%E5%B4%94%E4%B8%BD%E5%A8%9F/dp/B0012KE4T0
