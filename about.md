@@ -133,7 +133,15 @@ During break (early 2017 - mid 2017):
 During work at HKUST (mid 2017 - current):
 - [edX: Applications of Linear Algebra (Tim Chartier)]
 - [Coursera: Deep Learning (Andrew Ng)]
-- [Coursera: Neural Networks for Machine Learning (Geoffrey Hinton)]
+- [fast.ai Part 1 & Part 2 2017 (Jeremy Howard & Rachel Thomas)]
+- [Beautiful Visualization (Julie Steele & Noah Iliinsky)]
+- [CS231n: Convolutional Neural Networks for Visual Recognition]
+- [CS224n: Natural Language Processing with Deep Learning]
+- [Bay Area Deep Learning School]
+- [Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days (Jake Knapp, John Zeratsky, Braden Kowitz)]
+- [fast.ai Part 1 2018 (Jeremy Howard & Rachel Thomas)]
+- [fast.ai Machine Learning 2018 (Jeremy Howard & Rachel Thomas)]
+- [Visualization Analysis and Design (Tamara Munzner)]
 
 
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
@@ -248,4 +256,12 @@ During work at HKUST (mid 2017 - current):
 
 [edX: Applications of Linear Algebra (Tim Chartier)]: https://courses.edx.org/courses/DavidsonX/D003x.2/2T2015/course/
 [Coursera: Deep Learning (Andrew Ng)]: https://www.coursera.org/specializations/deep-learning
-[Coursera: Neural Networks for Machine Learning (Geoffrey Hinton)]: https://www.coursera.org/learn/neural-networks
+[fast.ai Part 1 & Part 2 2017 (Jeremy Howard & Rachel Thomas)]: http://course.fast.ai/
+[Beautiful Visualization (Julie Steele & Noah Iliinsky)]: https://www.amazon.com/dp/1449379869
+[CS231n: Convolutional Neural Networks for Visual Recognition]: http://cs231n.stanford.edu/
+[CS224n: Natural Language Processing with Deep Learning]: http://web.stanford.edu/class/cs224n/
+[Bay Area Deep Learning School]: https://www.youtube.com/playlist?list=PLrGkjV__54JPXsFtyxl9q6NWs1NHZtiPA
+[Sprint: How to Solve Big Problems and Test New Ideas in Just Five Days (Jake Knapp, John Zeratsky, Braden Kowitz)]: https://www.amazon.com/dp/B010MH1DAQ
+[fast.ai Part 1 2018 (Jeremy Howard & Rachel Thomas)]: http://course.fast.ai/
+[fast.ai Machine Learning 2018 (Jeremy Howard & Rachel Thomas)]: http://forums.fast.ai/t/another-treat-early-access-to-intro-to-machine-learning-videos/6826?source_topic_id=9398
+[Visualization Analysis and Design (Tamara Munzner)]: https://www.amazon.com/dp/1466508914
