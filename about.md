@@ -12,18 +12,21 @@ All Time Favourite:
 - [The Power of Habit (Charles Duhigg)]
 - [Coursera: Machine Learning (Andrew Ng)]
 - [Coursera: Learning How to Learn (Barbara Oakley & Terrence Sejnowski)]
+- [fast.ai (Jeremy Howard & Rachel Thomas)]
 
 During secondary school at P.L.K. Vicwood K.T.Chong Sixth Form College (late 2008 - mid 2010):
 - [張五常 (Steven Ng-Sheong Cheung)]
 - [The World is Flat (Thomas Friedman)]
 - [大前研一 (Kenichi Ohmae)]
 - [百年大學演講精華 (蔡元培,魯迅,胡適,林語堂,龍應台等)]
+- [親愛的安德烈 (龍應台)]
 - [唐山大地震 (錢鋼)]
 - [棋王 (阿城)]
 - [論語感悟 (于丹)]
 - [論語心得 (于丹)]
 - [The Five People You Meet in Heaven (Mitch Albom)]
 - [Tuesdays with Morrie (Mitch Albom)]
+- [Six Thinking Hats (Edward de Bono)]
 - [心理學是什麼 (崔麗娟)]
 - [World's Greenest Homes (TV Series)]
 
@@ -93,6 +96,7 @@ During break (early 2014 - mid 2015):
 - [Coursera: Mining Massive Datasets (Jeff Ullman & Anand Rajaraman & Jure Leskovec)]
 - [Udacity: AI for Robotics (Sebastian Thrun)]
 - [Coursera: Natural Language Processing (Dan Jurafsky & Christopher Manning)]
+- [Coursera: Making Better Group Decisions: Voting, Judgement Aggregation and Fair Division (Eric Pacuit)]
 - [edX: Write101x English Grammar and Style (Roslyn Petelin & Amber Gwynne & Catherine Blake & Dakoda Barker & James Blake)]
 - [How to Learn Math: For Students (Jo Boaler)]
 - [Udacity: Intro to the Design of Everyday Things (Don Norman & Kristian Simsarian & Chelsey Glasson)]
@@ -101,6 +105,7 @@ During break (early 2014 - mid 2015):
 
 During work at CUHK (mid 2015 - mid 2016):
 - [Coursera: Learning How to Learn (Barbara Oakley & Terrence Sejnowski)]
+- [Harvard: Philosophy Lecture: Justice (Michael Sandel)]
 - [Coursera: Introduction to Philosophy (Dave Ward & Duncan Pritchard & Michela Massimi & Suilin Lavelle & Matthew Chrisman & Allan Hazlett & Alasdair Richmond)]
 - [Coursera: Functional Programming Principles in Scala (Martin Odersky)]
 - [Coursera: Principles of Reactive Programming (Martin Odersky & Erik Meijer & Roland Kuhn)]
@@ -128,7 +133,7 @@ During break (early 2017 - mid 2017):
 - [The Elements of Investing (Burton Malkiel & Charles D. Ellis)]
 - [Frogs into Princes (Richard Bandler)]
 - [Khan Academy: The World of Math]
-- [Introduction to Mathematical Thinking (Keith Devlin)]
+- [Coursera: Introduction to Mathematical Thinking (Keith Devlin)]
 
 During work at HKUST (mid 2017 - current):
 - [edX: Applications of Linear Algebra (Tim Chartier)]
@@ -142,18 +147,23 @@ During work at HKUST (mid 2017 - current):
 - [fast.ai Part 1 2018 (Jeremy Howard & Rachel Thomas)]
 - [fast.ai Machine Learning 2018 (Jeremy Howard & Rachel Thomas)]
 - [Visualization Analysis and Design (Tamara Munzner)]
-
+- [名人 The Master of Go (川端康成 Yasunari Kawabata)]
+- [Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython (Wes McKinney)]
+- [Designing Great Data Products (Mike Loukides, Jeremy Howard, Margit Zwemer)]
+- [Nudge: Improving Decisions About Health, Wealth, and Happiness (Richard Thaler)]
 
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
 [The World is Flat (Thomas Friedman)]: http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890
 [大前研一 (Kenichi Ohmae)]: http://en.wikipedia.org/wiki/Kenichi_Ohmae
 [百年大學演講精華 (蔡元培,魯迅,胡適,林語堂,龍應台等)]: http://www.books.com.tw/products/0010220546
 [唐山大地震 (錢鋼)]: https://www.amazon.cn/%E5%94%90%E5%B1%B1%E5%A4%A7%E5%9C%B0%E9%9C%87-%E9%92%B1%E9%92%A2/dp/B001172YYQ
+[親愛的安德烈 (龍應台)]: https://www.amazon.com/dp/9882117686
 [棋王 (阿城)]: https://zh.wikipedia.org/wiki/%E6%A3%8B%E7%8E%8B_(%E9%98%BF%E5%9F%8E%E5%B0%8F%E8%AF%B4)
 [論語感悟 (于丹)]: https://www.amazon.cn/%E4%BA%8E%E4%B8%B9-%E8%AE%BA%E8%AF%AD-%E6%84%9F%E6%82%9F-%E4%BA%8E%E4%B8%B9/dp/B0016AKIXC
 [論語心得 (于丹)]: https://www.amazon.cn/%E4%BA%8E%E4%B8%B9%E8%AE%BA%E8%AF%AD%E5%BF%83%E5%BE%97-%E4%BA%8E%E4%B8%B9/dp/B0011CGKPK
 [The Five People You Meet in Heaven (Mitch Albom)]: http://www.amazon.com/Five-People-You-Meet-Heaven/dp/1401308589
 [Tuesdays with Morrie (Mitch Albom)]: http://www.amazon.com/Tuesdays-Morrie-Young-Greatest-Lesson/dp/076790592X
+[Six Thinking Hats (Edward de Bono)]: https://www.amazon.com/dp/0316178314
 [心理學是什麼 (崔麗娟)]: http://www.amazon.cn/%E5%BF%83%E7%90%86%E5%AD%A6%E6%98%AF%E4%BB%80%E4%B9%88-%E5%B4%94%E4%B8%BD%E5%A8%9F/dp/B0012KE4T0
 [World's Greenest Homes (TV Series)]: http://www.amazon.co.uk/Worlds-Greenest-Homes-Complete-Season/dp/B00HVQ6J9C
 
@@ -222,11 +232,13 @@ During work at HKUST (mid 2017 - current):
 [edX: Write101x English Grammar and Style (Roslyn Petelin & Amber Gwynne & Catherine Blake & Dakoda Barker & James Blake)]: https://courses.edx.org/courses/UQx/Write101x/3T2014/info
 [How to Learn Math: For Students (Jo Boaler)]: http://online.stanford.edu/course/how-to-learn-math
 [Coursera: Natural Language Processing (Dan Jurafsky & Christopher Manning)]: https://www.coursera.org/course/nlp
+[Coursera: Making Better Group Decisions: Voting, Judgement Aggregation and Fair Division (Eric Pacuit)]: https://www.mooc-list.com/course/making-better-group-decisions-voting-judgement-aggregation-and-fair-division-coursera
 [Udacity: Intro to the Design of Everyday Things (Don Norman & Kristian Simsarian & Chelsey Glasson)]: https://classroom.udacity.com/courses/design101
 [How to Start a Startup (Sam Altman)]: http://startupclass.samaltman.com/lists/about/
 [Viral Loop (Adam Penenberg)]: http://www.amazon.com/Viral-Loop-Facebook-Businesses-Themselves/dp/1401323499
 
 [Coursera: Learning How to Learn (Barbara Oakley & Terrence Sejnowski)]: https://www.coursera.org/learn/learning-how-to-learn
+[Harvard: Philosophy Lecture: Justice (Michael Sandel)]: https://www.youtube.com/playlist?list=PL72C62342291D5DAE
 [Coursera: Introduction to Philosophy (Dave Ward & Duncan Pritchard & Michela Massimi & Suilin Lavelle & Matthew Chrisman & Allan Hazlett & Alasdair Richmond)]: https://www.coursera.org/learn/philosophy
 [Coursera: Functional Programming Principles in Scala (Martin Odersky)]: https://www.coursera.org/course/progfun
 [Coursera: Principles of Reactive Programming (Martin Odersky & Erik Meijer & Roland Kuhn)]: https://www.coursera.org/course/reactive
@@ -252,10 +264,11 @@ During work at HKUST (mid 2017 - current):
 [The Elements of Investing (Burton Malkiel & Charles D. Ellis)]: https://www.amazon.com/Elements-Investing-Lessons-Every-Investor/dp/1118484878
 [Frogs into Princes (Richard Bandler)]: https://www.amazon.com/Frogs-into-Princes-Linguistic-Programming/dp/0911226192
 [Khan Academy: The World of Math]: https://www.khanacademy.org/mission/math
-[Introduction to Mathematical Thinking (Keith Devlin)]: https://www.coursera.org/learn/mathematical-thinking
+[Coursera: Introduction to Mathematical Thinking (Keith Devlin)]: https://www.coursera.org/learn/mathematical-thinking
 
 [edX: Applications of Linear Algebra (Tim Chartier)]: https://courses.edx.org/courses/DavidsonX/D003x.2/2T2015/course/
 [Coursera: Deep Learning (Andrew Ng)]: https://www.coursera.org/specializations/deep-learning
+[fast.ai (Jeremy Howard & Rachel Thomas)]: http://course.fast.ai/
 [fast.ai Part 1 & Part 2 2017 (Jeremy Howard & Rachel Thomas)]: http://course.fast.ai/
 [Beautiful Visualization (Julie Steele & Noah Iliinsky)]: https://www.amazon.com/dp/1449379869
 [CS231n: Convolutional Neural Networks for Visual Recognition]: http://cs231n.stanford.edu/
@@ -265,3 +278,7 @@ During work at HKUST (mid 2017 - current):
 [fast.ai Part 1 2018 (Jeremy Howard & Rachel Thomas)]: http://course.fast.ai/
 [fast.ai Machine Learning 2018 (Jeremy Howard & Rachel Thomas)]: http://forums.fast.ai/t/another-treat-early-access-to-intro-to-machine-learning-videos/6826?source_topic_id=9398
 [Visualization Analysis and Design (Tamara Munzner)]: https://www.amazon.com/dp/1466508914
+[名人 The Master of Go (川端康成 Yasunari Kawabata)]: https://book.douban.com/subject/1920846/
+[Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython (Wes McKinney)]: https://www.amazon.com/dp/1449319793
+[Nudge: Improving Decisions About Health, Wealth, and Happiness (Richard Thaler)]: https://www.amazon.com/dp/014311526X
+[Designing Great Data Products (Mike Loukides, Jeremy Howard, Margit Zwemer)]: http://shop.oreilly.com/product/0636920026082.do

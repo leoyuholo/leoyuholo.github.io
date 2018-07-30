@@ -6,16 +6,16 @@
   "homepage": "https://leoyuholo.github.io",
   "author": "Leo Yu Ho, Lo <leoyuholo@gmail.com>",
   "scripts": {
-    "build": "jade --obj basicinfo.json index.jade",
-    "watch": "jade --obj basicinfo.json --watch index.jade",
+    "build": "pug --obj basicinfo.json index.pug",
+    "watch": "pug --obj basicinfo.json --watch index.pug",
     "lite": "lite-server",
     "dev": "concurrently \"npm run watch\" \"npm run lite\""
   },
   "devDependencies": {
-    "concurrently": "^2.0.0",
-    "jade": "^1.11.0",
+    "concurrently": "^3.6.1",
+    "jstransformer-marked": "^1.0.3",
+    "jstransformer-stylus": "^1.5.0",
     "lite-server": "^2.2.0",
-    "marked": "^0.3.5",
-    "stylus": "^0.54.5"
+    "pug-cli": "^1.0.0-alpha6"
   }
 }
