@@ -26,20 +26,20 @@ html
           .l-row-header#contact-header
             h2 Contact
           .l-row-content#contact-content
+            if basicinfo.contacts.email
+              .contact-email= basicinfo.contacts.email
             if basicinfo.contacts.github
               .contact-github
                 a(target="_blank", href="https://github.com/" + basicinfo.contacts.github)= "github/" + basicinfo.contacts.github
+            if basicinfo.contacts.linkedin
+              .contact-linkedin
+                a(target="_blank", href="https://www.linkedin.com/in/" + basicinfo.contacts.linkedin)= "linkedin/" + basicinfo.contacts.linkedin
             // if basicinfo.contacts.angellist
             //  .contact-angellist
             //    a(target="_blank", href="https://angel.co/" + basicinfo.contacts.angellist)= "angel.co/" + basicinfo.contacts.angellist
             // if basicinfo.contacts.gform
             //  .contact-gform
             //    a(target="_blank", href=basicinfo.contacts.gform.href)= basicinfo.contacts.gform.text
-            if basicinfo.contacts.linkedin
-              .contact-linkedin
-                a(target="_blank", href="https://www.linkedin.com/in/" + basicinfo.contacts.linkedin)= "linkedin/" + basicinfo.contacts.linkedin
-            if basicinfo.contacts.email
-              .contact-email= basicinfo.contacts.email
       .l-row#project
         .l-row-header#project-header
           h2 Projects

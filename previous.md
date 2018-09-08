@@ -2,7 +2,7 @@
 > After a year working as research assistant, I decided to start my postgraduate study with primary focus on data visualization and any related field of research.
 
 ### Research Assistant at [VisLab](http://vis.cse.ust.hk/) of HKUST, mid 2017 - mid 2018
-> [VisLab](http://vis.cse.ust.hk/) is a research group lead by [Prof. Huamin Qu](http://huamin.org/). I am responsible for developing VisMooc project, an exciting project on data visualization for all aspects of Massive Open Online Course.
+> [VisLab](http://vis.cse.ust.hk/) is a research group lead by [Prof. Huamin Qu](http://huamin.org/). I am responsible for developing [VisMooc](http://elearning.hkustvis.org) project, an exciting project on data visualization for all aspects of Massive Open Online Course.
 
 ### Software Engineer at [Lamplight Analytics (closed)](https://en.wikipedia.org/wiki/Lamplight_Analytics), mid 2016 - early 2017
 > Lamplight Analytics is a startup collects data from social media, analyses and spots influencers. I am responsible for building scalable and reliable data acquisition backend to support the analysis.

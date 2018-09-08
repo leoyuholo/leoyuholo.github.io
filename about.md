@@ -151,6 +151,7 @@ During work at HKUST (mid 2017 - current):
 - [Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython (Wes McKinney)]
 - [Designing Great Data Products (Mike Loukides, Jeremy Howard, Margit Zwemer)]
 - [Nudge: Improving Decisions About Health, Wealth, and Happiness (Richard Thaler)]
+- [fast.ai Part 2 2018 (Jeremy Howard & Rachel Thomas)]
 
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
 [The World is Flat (Thomas Friedman)]: http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890
@@ -282,3 +283,4 @@ During work at HKUST (mid 2017 - current):
 [Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython (Wes McKinney)]: https://www.amazon.com/dp/1449319793
 [Nudge: Improving Decisions About Health, Wealth, and Happiness (Richard Thaler)]: https://www.amazon.com/dp/014311526X
 [Designing Great Data Products (Mike Loukides, Jeremy Howard, Margit Zwemer)]: http://shop.oreilly.com/product/0636920026082.do
+[fast.ai Part 2 2018 (Jeremy Howard & Rachel Thomas)]: http://course.fast.ai/part2.html
