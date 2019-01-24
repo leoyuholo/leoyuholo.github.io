@@ -6,4 +6,4 @@ __Hi, there! I am Leo, live in Hong Kong. I am now doing my postgraduate study a
 
 *I love data visualization. With the gigantic amount of data collected, we cannot see the truth beneath it without visualizing it. Data visualization incorporates a broad range of knowledge to let us see in the ocean of data. It is both computationally technical and psychologically humane while the painting is artistically pleasing.*
 
-__*Let's visualize our world with data!*__
+__*Let's visualize the world!*__
