@@ -135,7 +135,7 @@ During break (early 2017 - mid 2017):
 - [Khan Academy: The World of Math]
 - [Coursera: Introduction to Mathematical Thinking (Keith Devlin)]
 
-During work at HKUST (mid 2017 - current):
+During work and study at HKUST (mid 2017 - current):
 - [edX: Applications of Linear Algebra (Tim Chartier)]
 - [Coursera: Deep Learning (Andrew Ng)]
 - [fast.ai Part 1 & Part 2 2017 (Jeremy Howard & Rachel Thomas)]
@@ -152,6 +152,13 @@ During work at HKUST (mid 2017 - current):
 - [Designing Great Data Products (Mike Loukides, Jeremy Howard, Margit Zwemer)]
 - [Nudge: Improving Decisions About Health, Wealth, and Happiness (Richard Thaler)]
 - [fast.ai Part 2 2018 (Jeremy Howard & Rachel Thomas)]
+- [見識 (吳軍)]
+- [Civilizations (BBC)]
+- [Planet Earch II (BBC)]
+- [Interactive Data Visualization for the Web: An Introduction to Designing with D3 (Scott Murray)]
+- [Dynasties (BBC)]
+- [Are Our Kids Tough Enough? Chinese School (BBC)]
+- [Born to Run (Christopher McDougall)]
 
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
 [The World is Flat (Thomas Friedman)]: http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890
@@ -284,3 +291,10 @@ During work at HKUST (mid 2017 - current):
 [Nudge: Improving Decisions About Health, Wealth, and Happiness (Richard Thaler)]: https://www.amazon.com/dp/014311526X
 [Designing Great Data Products (Mike Loukides, Jeremy Howard, Margit Zwemer)]: http://shop.oreilly.com/product/0636920026082.do
 [fast.ai Part 2 2018 (Jeremy Howard & Rachel Thomas)]: http://course.fast.ai/part2.html
+[見識 (吳軍)]: https://www.amazon.cn/dp/B0794JYPBR
+[Civilizations (BBC)]: https://www.imdb.com/title/tt7104930/
+[Planet Earch II (BBC)]: https://www.imdb.com/title/tt5491994/
+[Interactive Data Visualization for the Web: An Introduction to Designing with D3 (Scott Murray)]: https://www.amazon.com/dp/0307279189
+[Dynasties (BBC)]: https://www.imdb.com/title/tt9130692/
+[Are Our Kids Tough Enough? Chinese School (BBC)]: https://www.bbc.co.uk/programmes/b06565zm
+[Born to Run (Christopher McDougall)]: https://www.amazon.com/Born-Run-Hidden-Superathletes-Greatest/dp/0307279189

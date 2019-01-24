@@ -8,6 +8,9 @@
 ### VisMOOC+, early 2018
 > VisMOOC+ is an experimental attempt to redesign the original [VisMOOC](https://github.com/HKUST-VISLab/vismooc-front-end) of [HKUST VisLab](http://hkustvis.org/). -->
 
+### 100 Vis Challenge, late 2018 - current
+> 100 Vis Challenge is an on-going challenge for myself to draw 100 beautiful visualizations with public datasets. It is viewable on web browser. [[Observable]](https://beta.observablehq.com/@leoyuholo)
+
 ### aimole, early 2016
 > aimole is a competition platform for game playing AI. Students compete on the leaderboard by writing bots to play against each other. We have developed two games, [Othello](https://github.com/ymcatar/aimole-othello) and [2048](https://github.com/jjanicechen/aimole-2048). [[GitHub]](https://github.com/leoyuholo/aimole)
 
