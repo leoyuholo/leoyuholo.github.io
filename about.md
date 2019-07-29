@@ -86,6 +86,7 @@ During break (early 2014 - mid 2015):
 - [Test Driven JavaScript Development (Christian Johansen)]
 - [Git in Practice (Mike McQuaid)]
 - [ng-book (Ari Lerner)]
+- [The Little Redis Book (Karl Seguin)]
 - [Maintainable JavaScript (Nicholas C. Zakas)]
 - [The art of readable code (Dustin Boswell & Trevor Foucher)]
 - [Refactoring (Martin Fowler)]
@@ -121,6 +122,7 @@ During work at Lamplight Analytics (mid 2016 - early 2017):
 - [Coursera: Stanford Introduction to Food and Health (Maya Adam)]
 - [Coursera: Child Nutrition and Cooking (Maya Adam)]
 - [Hackers & Painters (Paul Graham)]
+- [如何變得有思想 (阮一峰)]
 - [Zero to One (Peter Thiel)]
 - [文明之光 (吳軍)]
 - [硅谷之謎 (吳軍)]
@@ -159,6 +161,14 @@ During work and study at HKUST (mid 2017 - current):
 - [Dynasties (BBC)]
 - [Are Our Kids Tough Enough? Chinese School (BBC)]
 - [Born to Run (Christopher McDougall)]
+- [Coursera: Data Visualization with Advanced Excel (PwC)]
+- [Coursera: Data Visualization and Communication with Tableau (Jana Borg)]
+- [Amusing Ourselves to Death (Neil Postman)]
+- [Data Wise in Action (Kathryn Parker Boudett, Jennifer L. Steele)]
+- [Data Wise (Kathryn Parker Boudett, Elizabeth A. City, Richard J. Murnane)]
+- [Homo Deus: A Brief History of Tomorrow (Yuval Noah Harari)]
+- [Sapiens: A Brief History of Humankind (Yuval Noah Harari)]
+- [Why We Work (Barry Schwartz)]
 
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
 [The World is Flat (Thomas Friedman)]: http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890
@@ -227,6 +237,7 @@ During work and study at HKUST (mid 2017 - current):
 [Test Driven JavaScript Development (Christian Johansen)]: http://www.amazon.com/Test-Driven-JavaScript-Development-Developers-Library/dp/0321683919
 [Git in Practice (Mike McQuaid)]: http://www.amazon.com/Git-Practice-Mike-McQuaid/dp/1617291978
 [ng-book (Ari Lerner)]: http://www.amazon.com/ng-book-The-Complete-Book-AngularJS/dp/099134460X
+[The Little Redis Book (Karl Seguin)]: https://www.openmymind.net/2012/1/23/The-Little-Redis-Book/
 [Maintainable JavaScript (Nicholas C. Zakas)]: http://www.amazon.com/Maintainable-JavaScript-Nicholas-C-Zakas/dp/1449327680
 [The art of readable code (Dustin Boswell & Trevor Foucher)]: http://www.amazon.com/Art-Readable-Code-Theory-Practice/dp/0596802293
 [Refactoring (Martin Fowler)]: http://www.amazon.com/Refactoring-Improving-Design-Existing-Code/dp/0201485672
@@ -260,6 +271,7 @@ During work and study at HKUST (mid 2017 - current):
 [Coursera: Calculus Two: Sequences and Series (Jim Fowler)]: https://www.coursera.org/learn/advanced-calculus
 [Hackers & Painters (Paul Graham)]: https://www.amazon.com/Hackers-Painters-Big-Ideas-Computer/dp/1449389554
 [文明之光 (吳軍)]: https://www.amazon.cn/%E6%96%87%E6%98%8E%E4%B9%8B%E5%85%89-%E5%90%B4%E5%86%9B/dp/B00QIIBFQQ
+[如何變得有思想 (阮一峰)]: https://www.amazon.cn/dp/B00Q7UVFKQ
 [Zero to One (Peter Thiel)]: https://www.amazon.com/Zero-One-Notes-Startups-Future/dp/0804139296
 [硅谷之謎 (吳軍)]: https://www.amazon.cn/%E5%9B%BE%E4%B9%A6/dp/B01838I4ZI
 [智能時代 (吳軍)]: https://www.amazon.cn/%E5%9B%BE%E4%B9%A6/dp/B01L8BZ3TC
@@ -298,3 +310,11 @@ During work and study at HKUST (mid 2017 - current):
 [Dynasties (BBC)]: https://www.imdb.com/title/tt9130692/
 [Are Our Kids Tough Enough? Chinese School (BBC)]: https://www.bbc.co.uk/programmes/b06565zm
 [Born to Run (Christopher McDougall)]: https://www.amazon.com/Born-Run-Hidden-Superathletes-Greatest/dp/0307279189
+[Coursera: Data Visualization with Advanced Excel (PwC)]: https://www.coursera.org/learn/advanced-excel
+[Coursera: Data Visualization and Communication with Tableau (Jana Borg)]: https://www.coursera.org/learn/analytics-tableau
+[Amusing Ourselves to Death (Neil Postman)]: https://www.amazon.com/Amusing-Ourselves-Death-Discourse-Business/dp/014303653X
+[Data Wise in Action (Kathryn Parker Boudett, Jennifer L. Steele)]: https://www.amazon.com/Data-Wise-Action-Teaching-Learning/dp/1891792806
+[Data Wise (Kathryn Parker Boudett, Elizabeth A. City, Richard J. Murnane)]: https://www.amazon.com/Data-Revised-Expanded-Step-Step/dp/161250521X
+[Homo Deus: A Brief History of Tomorrow (Yuval Noah Harari)]: https://www.amazon.com/Homo-Deus-Brief-History-Tomorrow/dp/0062464310
+[Sapiens: A Brief History of Humankind (Yuval Noah Harari)]: https://www.amazon.com/Sapiens-Humankind-Yuval-Noah-Harari/dp/0062316095
+[Why We Work (Barry Schwartz)]: https://www.amazon.com/Why-We-Work-Barry-Schwartz/dp/144237814X

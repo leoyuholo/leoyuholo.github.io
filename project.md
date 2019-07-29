@@ -8,17 +8,20 @@
 ### VisMOOC+, early 2018
 > VisMOOC+ is an experimental attempt to redesign the original [VisMOOC](https://github.com/HKUST-VISLab/vismooc-front-end) of [HKUST VisLab](http://hkustvis.org/). -->
 
+### Learning Vis Tools, early 2019
+> Learning Vis Tools is a series of data visualization tutorials covering a wide range of visualization tools covering GUI, Python and Javascript. [[GitHub]](https://github.com/leoyuholo/learning-vis-tools) Academic Paper: [[arXiv]](https://arxiv.org/abs/1907.08796)
+
 ### 100 Vis Challenge, late 2018 - current
-> 100 Vis Challenge is an on-going challenge for myself to draw 100 beautiful visualizations with public datasets. It is viewable on web browser. [[Observable]](https://beta.observablehq.com/@leoyuholo)
+> 100 Vis Challenge is an on-going challenge for myself to draw 100 beautiful visualizations with public datasets. [[Observable]](https://beta.observablehq.com/@leoyuholo)
 
 ### aimole, early 2016
 > aimole is a competition platform for game playing AI. Students compete on the leaderboard by writing bots to play against each other. We have developed two games, [Othello](https://github.com/ymcatar/aimole-othello) and [2048](https://github.com/jjanicechen/aimole-2048). [[GitHub]](https://github.com/leoyuholo/aimole)
 
 ### codeSubmit, late 2015
-> codeSubmit is a programming assignment online judge. Students can directly do coding on web, run their code and get feedback immediately [[GitHub]](https://github.com/leoyuholo/codesubmit)
+> codeSubmit is a programming assignment online judge. Students can directly do coding on web, run their code and get feedback immediately. [[GitHub]](https://github.com/leoyuholo/codesubmit)
 
 ### Rumours Hub, early 2015
-> Rumours Hub is a maching learning project to extract information from football transfer news using techniques learned from Andrew Ng's Machine Learning Course on Coursera [[Demo]](http://rumourshub.com)
+> Rumours Hub is a maching learning project to extract information from football transfer news using techniques learned from Andrew Ng's Machine Learning Course on Coursera. [[Demo]](http://rumourshub.com)
 
 <!-- ### Auth (Node.js Practice), mid 2014
 > Javascript, Node.js [[GitHub]](https://github.com/leoyuholo/auth)

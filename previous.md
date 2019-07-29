@@ -8,7 +8,7 @@
 > Lamplight Analytics is a startup collects data from social media, analyses and spots influencers. I am responsible for building scalable and reliable data acquisition backend to support the analysis.
 
 ### Software Engineer of [ENGG1110 Online Course](http://tywong.github.io/gitbook-engg1110/) at CUHK, mid 2015 - mid 2016
-> I am the engineer of the online course taught by my former teacher [Dr. Wong Tsz Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), including [course materials (gitbook)](https://www.youtube.com/watch?v=SLM3dcWTUuU), assignments (supported by [codeSubmit](https://github.com/leoyuholo/codesubmit)) and project (supported by [aimole](https://github.com/leoyuholo/aimole))
+> I am the engineer of the online course taught by my former teacher [Dr. Wong Tsz Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), including [course materials (gitbook)](https://www.youtube.com/watch?v=SLM3dcWTUuU), assignments (supported by [codeSubmit](https://github.com/leoyuholo/codesubmit)) and project (supported by [aimole](https://github.com/leoyuholo/aimole)).
 
 <!-- 
 ### Software Engineer of Mobigator Technology Group, mid 2013 - early 2014
