@@ -9,7 +9,7 @@
 > VisMOOC+ is an experimental attempt to redesign the original [VisMOOC](https://github.com/HKUST-VISLab/vismooc-front-end) of [HKUST VisLab](http://hkustvis.org/). -->
 
 ### Learning Vis Tools, early 2019
-> Learning Vis Tools is a series of data visualization tutorials covering a wide range of visualization tools covering GUI, Python and Javascript. [[GitHub]](https://github.com/leoyuholo/learning-vis-tools) Academic Paper: [[arXiv]](https://arxiv.org/abs/1907.08796)
+> Learning Vis Tools is a series of data visualization tutorials covering a wide range of visualization tools covering GUI, Python and Javascript. [[GitHub]](https://github.com/leoyuholo/learning-vis-tools) Academic Paper: [[arXiv]](https://arxiv.org/abs/1907.08796) Presentation: [[@VIS19]](http://bit.ly/vis-tools-vis19)
 
 ### 100 Vis Challenge, late 2018 - current
 > 100 Vis Challenge is an on-going challenge for myself to draw 100 beautiful visualizations with public datasets. [[Observable]](https://beta.observablehq.com/@leoyuholo)

@@ -156,11 +156,12 @@ During work and study at HKUST (mid 2017 - current):
 - [fast.ai Part 2 2018 (Jeremy Howard & Rachel Thomas)]
 - [見識 (吳軍)]
 - [Civilizations (BBC)]
-- [Planet Earch II (BBC)]
+- [Planet Earth II (BBC)]
 - [Interactive Data Visualization for the Web: An Introduction to Designing with D3 (Scott Murray)]
 - [Dynasties (BBC)]
 - [Are Our Kids Tough Enough? Chinese School (BBC)]
 - [Born to Run (Christopher McDougall)]
+- [Planet Earth (BBC)]
 - [Coursera: Data Visualization with Advanced Excel (PwC)]
 - [Coursera: Data Visualization and Communication with Tableau (Jana Borg)]
 - [Amusing Ourselves to Death (Neil Postman)]
@@ -169,6 +170,13 @@ During work and study at HKUST (mid 2017 - current):
 - [Homo Deus: A Brief History of Tomorrow (Yuval Noah Harari)]
 - [Sapiens: A Brief History of Humankind (Yuval Noah Harari)]
 - [Why We Work (Barry Schwartz)]
+- [The Big Book of Dashboards (Steve Wexler, Jeffrey Shaffer, Andy Cotgreave)]
+- [Outliers: The Story of Success (Malcolm Gladwell)]
+- [人間失格 No Longer Human (太宰治 Osamu Dazai)]
+<!-- - [21 Lessons for the 21st Century (Yuval Noah Harari)] -->
+<!-- - [Whiplash: How to Survive Our Faster Future (Joi Ito, Jeff Howe)] -->
+- [The Secrets of Quantum Physics (BBC)]
+<!-- - [Our Planet (David Attenborough)] -->
 
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
 [The World is Flat (Thomas Friedman)]: http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890
@@ -305,11 +313,12 @@ During work and study at HKUST (mid 2017 - current):
 [fast.ai Part 2 2018 (Jeremy Howard & Rachel Thomas)]: http://course.fast.ai/part2.html
 [見識 (吳軍)]: https://www.amazon.cn/dp/B0794JYPBR
 [Civilizations (BBC)]: https://www.imdb.com/title/tt7104930/
-[Planet Earch II (BBC)]: https://www.imdb.com/title/tt5491994/
+[Planet Earth II (BBC)]: https://www.imdb.com/title/tt5491994/
 [Interactive Data Visualization for the Web: An Introduction to Designing with D3 (Scott Murray)]: https://www.amazon.com/dp/0307279189
 [Dynasties (BBC)]: https://www.imdb.com/title/tt9130692/
 [Are Our Kids Tough Enough? Chinese School (BBC)]: https://www.bbc.co.uk/programmes/b06565zm
 [Born to Run (Christopher McDougall)]: https://www.amazon.com/Born-Run-Hidden-Superathletes-Greatest/dp/0307279189
+[Planet Earth (BBC)]: https://www.imdb.com/title/tt0795176/
 [Coursera: Data Visualization with Advanced Excel (PwC)]: https://www.coursera.org/learn/advanced-excel
 [Coursera: Data Visualization and Communication with Tableau (Jana Borg)]: https://www.coursera.org/learn/analytics-tableau
 [Amusing Ourselves to Death (Neil Postman)]: https://www.amazon.com/Amusing-Ourselves-Death-Discourse-Business/dp/014303653X
@@ -318,3 +327,11 @@ During work and study at HKUST (mid 2017 - current):
 [Homo Deus: A Brief History of Tomorrow (Yuval Noah Harari)]: https://www.amazon.com/Homo-Deus-Brief-History-Tomorrow/dp/0062464310
 [Sapiens: A Brief History of Humankind (Yuval Noah Harari)]: https://www.amazon.com/Sapiens-Humankind-Yuval-Noah-Harari/dp/0062316095
 [Why We Work (Barry Schwartz)]: https://www.amazon.com/Why-We-Work-Barry-Schwartz/dp/144237814X
+[The Big Book of Dashboards (Steve Wexler, Jeffrey Shaffer, Andy Cotgreave)]: https://www.amazon.com/Big-Book-Dashboards-Visualizing-Real-World/dp/1119282713
+[Outliers: The Story of Success (Malcolm Gladwell)]: https://www.amazon.com/Outliers-Story-Success-Malcolm-Gladwell/dp/0316017930
+[人間失格 No Longer Human (太宰治 Osamu Dazai)]: https://book.douban.com/subject/4011670/
+[21 Lessons for the 21st Century (Yuval Noah Harari)]: https://www.amazon.com/Lessons-21st-Century-Yuval-Harari/dp/0525512179
+[Whiplash: How to Survive Our Faster Future (Joi Ito, Jeff Howe)]: https://www.amazon.com/Whiplash-How-Survive-Faster-Future-ebook/dp/B01A5VQUOI
+[The Secrets of Quantum Physics (BBC)]: https://www.imdb.com/title/tt4636870/
+[The Secret Life of Chaos (BBC)]: https://www.imdb.com/title/tt1674741/
+[Our Planet (David Attenborough)]: https://www.imdb.com/title/tt9253866/
