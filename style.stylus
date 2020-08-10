@@ -68,13 +68,13 @@ h2
 	font-style italic
 	@media (min-width: 750px)
 		float left
-		width 10em
+		width 11em
 		padding-left 1em
 		border-left solid 0.35em #ccc
 
 .l-row-content
 	@media (min-width: 750px)
-		margin-left 11.35em
+		margin-left 12.35em
 
 #contact-content
 	display table
