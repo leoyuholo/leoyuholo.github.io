@@ -6,16 +6,19 @@
   "homepage": "https://leoyuholo.github.io",
   "author": "Leo Yu Ho, Lo <leoyuholo@gmail.com>",
   "scripts": {
-    "build": "pug --obj basicinfo.json index.pug",
+    "minify": "html-minifier --collapse-whitespace --remove-comments --minify-css true --minify-js true index.html -o index.html",
+    "build": "pug --obj basicinfo.json index.pug && npm run minify",
     "watch": "pug --obj basicinfo.json --watch index.pug",
-    "lite": "lite-server",
+    "lite": "browser-sync start -c bs-config.js",
     "dev": "concurrently \"npm run watch\" \"npm run lite\""
   },
   "devDependencies": {
-    "concurrently": "^3.6.1",
-    "jstransformer-marked": "^1.0.3",
+    "browser-sync": "^2.26.12",
+    "concurrently": "^5.3.0",
+    "html-minifier": "^4.0.0",
+    "jstransformer-markdown-it": "^2.1.0",
     "jstransformer-stylus": "^1.5.0",
-    "lite-server": "^2.2.0",
+    "marked": "^1.1.1",
     "pug-cli": "^1.0.0-alpha6"
   }
 }

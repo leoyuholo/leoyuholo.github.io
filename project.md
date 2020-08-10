@@ -1,3 +1,5 @@
+### Bad Vis Browser, early 2020
+> [Bad Vis Browser](https://leoyuholo.github.io/bad-vis-browser) is a collection of bad visualizations collected by the subreddit community [r/dataisugly](https://www.reddit.com/r/dataisugly). I labeled each visualization and put them into a gallery. [[Dataset]](https://github.com/leoyuholo/bad-vis-images) [[GitHub]](https://github.com/leoyuholo/bad-vis-browser)
 
 <!-- ### 100 Vis Challenge, mid 2018 - current
 > I am building one hundred visualizations to practice the techniques I had learnt from [Tamara Munzner's book](https://www.amazon.com/dp/1466508914)
@@ -9,19 +11,19 @@
 > VisMOOC+ is an experimental attempt to redesign the original [VisMOOC](https://github.com/HKUST-VISLab/vismooc-front-end) of [HKUST VisLab](http://hkustvis.org/). -->
 
 ### Learning Vis Tools, early 2019
-> Learning Vis Tools is a series of data visualization tutorials covering a wide range of visualization tools covering GUI, Python and Javascript. [[GitHub]](https://github.com/leoyuholo/learning-vis-tools) Academic Paper: [[arXiv]](https://arxiv.org/abs/1907.08796) Presentation: [[@VIS19]](http://bit.ly/vis-tools-vis19)
+> [Learning Vis Tools]((https://github.com/leoyuholo/learning-vis-tools)) is a series of data visualization tutorials covering a wide range of visualization tools covering GUI, Python and Javascript. [[arXiv]](https://arxiv.org/abs/1907.08796) [[Presentation@VIS19]](http://bit.ly/vis-tools-vis19) [[GitHub]](https://github.com/leoyuholo/learning-vis-tools)
 
 ### 100 Vis Challenge, late 2018 - current
 > 100 Vis Challenge is an on-going challenge for myself to draw 100 beautiful visualizations with public datasets. [[Observable]](https://beta.observablehq.com/@leoyuholo)
 
 ### aimole, early 2016
-> aimole is a competition platform for game playing AI. Students compete on the leaderboard by writing bots to play against each other. We have developed two games, [Othello](https://github.com/ymcatar/aimole-othello) and [2048](https://github.com/jjanicechen/aimole-2048). [[GitHub]](https://github.com/leoyuholo/aimole)
+> [aimole]((https://github.com/leoyuholo/aimole)) is a competition platform for game playing AI. Students compete on the leaderboard by writing bots to play against each other. We have developed two games, [Othello](https://github.com/ymcatar/aimole-othello) and [2048](https://github.com/jjanicechen/aimole-2048). [[GitHub]](https://github.com/leoyuholo/aimole)
 
 ### codeSubmit, late 2015
-> codeSubmit is a programming assignment online judge. Students can directly do coding on web, run their code and get feedback immediately. [[GitHub]](https://github.com/leoyuholo/codesubmit)
+> [codeSubmit]((https://github.com/leoyuholo/codesubmit)) is a programming assignment online judge. Students can directly do coding on web, run their code and get feedback immediately. [[GitHub]](https://github.com/leoyuholo/codesubmit)
 
 ### Rumours Hub, early 2015
-> Rumours Hub is a maching learning project to extract information from football transfer news using techniques learned from Andrew Ng's Machine Learning Course on Coursera. [[Demo]](http://rumourshub.com)
+> [Rumours Hub]((http://rumourshub.com)) is a maching learning project to extract information from football transfer news using techniques learned from Andrew Ng's Machine Learning Course on Coursera. [[Demo]](http://rumourshub.com)
 
 <!-- ### Auth (Node.js Practice), mid 2014
 > Javascript, Node.js [[GitHub]](https://github.com/leoyuholo/auth)

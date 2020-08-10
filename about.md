@@ -173,10 +173,18 @@ During work and study at HKUST (mid 2017 - current):
 - [The Big Book of Dashboards (Steve Wexler, Jeffrey Shaffer, Andy Cotgreave)]
 - [Outliers: The Story of Success (Malcolm Gladwell)]
 - [人間失格 No Longer Human (太宰治 Osamu Dazai)]
-<!-- - [21 Lessons for the 21st Century (Yuval Noah Harari)] -->
-<!-- - [Whiplash: How to Survive Our Faster Future (Joi Ito, Jeff Howe)] -->
+- [21 Lessons for the 21st Century (Yuval Noah Harari)]
 - [The Secrets of Quantum Physics (BBC)]
-<!-- - [Our Planet (David Attenborough)] -->
+- [Our Planet (David Attenborough)]
+- [The Planets (Brian Cox)](https://www.imdb.com/title/tt10394800/)
+- [The Story of Maths (BBC)](https://www.imdb.com/title/tt1926910/)
+- [Calling Bullshit (Carl T. Bergstrom and Jevin West)](https://callingbullshit.org/index.html)
+- [Whiplash: How to Survive Our Faster Future (Joi Ito and Jeff Howe)](https://www.amazon.com/Whiplash-How-Survive-Faster-Future-ebook/dp/B01A5VQUOI)
+- [How Charts Lie: Getting Smarter about Visual Information (Alberto Cairo)](https://www.amazon.com/How-Charts-Lie-Getting-Information/dp/1324001569)
+- [Measure What Matters: How Google, Bono, and the Gates Foundation Rock the World with OKRs (John Doerr)](https://www.amazon.com/Measure-What-Matters-Google-Foundation-ebook/dp/B078FZ9SYB)
+- [You're Not Listening: What You're Missing and Why It Matters (Kate Murphy)](https://www.amazon.com/Youre-Not-Listening-Missing-Matters/dp/1250297192)
+- [How to Lie with Statistics (Darrell Huff)](https://www.amazon.com/How-Lie-Statistics-Darrell-Huff/dp/0393310728)
+- [How to Lie with Maps (Mark Monmonier)](https://www.amazon.com/How-Lie-Maps-Mark-Monmonier/dp/0226534219)
 
 [張五常 (Steven Ng-Sheong Cheung)]: http://en.wikipedia.org/wiki/Steven_N._S._Cheung
 [The World is Flat (Thomas Friedman)]: http://www.amazon.com/The-World-Flat-Thomas-Friedman/dp/0141034890

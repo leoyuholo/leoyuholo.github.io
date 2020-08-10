@@ -20,7 +20,7 @@ html
       .intro#lyhl-intro
           h1#title= basicinfo.title
           p#description
-            include:marked description.md
+            include:markdown-it(html=true) description.md
       if basicinfo.contacts
         .l-row#contact
           .l-row-header#contact-header
@@ -34,30 +34,24 @@ html
             if basicinfo.contacts.linkedin
               .contact-linkedin
                 a(target="_blank", href="https://www.linkedin.com/in/" + basicinfo.contacts.linkedin)= "linkedin/" + basicinfo.contacts.linkedin
-            // if basicinfo.contacts.angellist
-            //  .contact-angellist
-            //    a(target="_blank", href="https://angel.co/" + basicinfo.contacts.angellist)= "angel.co/" + basicinfo.contacts.angellist
-            // if basicinfo.contacts.gform
-            //  .contact-gform
-            //    a(target="_blank", href=basicinfo.contacts.gform.href)= basicinfo.contacts.gform.text
       .l-row#project
         .l-row-header#project-header
           h2 Projects
         .l-row-content#project-content
           .md-content
-            include:marked project.md
+            include:markdown-it(html=true) project.md
       .l-row#previous
         .l-row-header#previous-header
           h2 Previous
         .l-row-content#previous-content
           .md-content
-            include:marked previous.md
+            include:markdown-it(html=true) previous.md
       .l-row#about
         .l-row-header#about-header
           h2 About me
         .l-row-content#about-content
           .md-content
-            include:marked about.md
+            include:markdown-it(html=true) about.md
       .l-footer
         = "Last edited: " + monthNames[date.getMonth()] + ', ' + date.getFullYear()
     script(type='text/javascript').
