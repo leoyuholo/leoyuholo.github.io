@@ -34,18 +34,18 @@ html
             if basicinfo.contacts.linkedin
               .contact-linkedin
                 a(target="_blank", href="https://www.linkedin.com/in/" + basicinfo.contacts.linkedin)= "linkedin/" + basicinfo.contacts.linkedin
-      .l-row#publication
-        .l-row-header#publication-header
-          h2 Publications
-        .l-row-content#publication-content
-          .md-content
-            include:markdown-it(html=true) publications.md
       .l-row#project
         .l-row-header#project-header
           h2 Projects
         .l-row-content#project-content
           .md-content
             include:markdown-it(html=true) project.md
+      .l-row#publication
+        .l-row-header#publication-header
+          h2 Publications
+        .l-row-content#publication-content
+          .md-content
+            include:markdown-it(html=true) publications.md
       .l-row#previous
         .l-row-header#previous-header
           h2 Previous

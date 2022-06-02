@@ -1,3 +1,6 @@
+### Bad Vis Browser V2, late 2021
+> [Bad Vis Browser](https://leoyuholo.github.io/bad-vis-browser) is a collection of bad visualizations collected from the Internet. I labeled each visualization and put them into a gallery. [[Dataset]](https://osf.io/wghxd) [[GitHub]](https://github.com/leoyuholo/bad-vis-browser)
+
 ### Bad Vis Browser, early 2020
 > [Bad Vis Browser](https://leoyuholo.github.io/bad-vis-browser) is a collection of bad visualizations collected by the subreddit community [r/dataisugly](https://www.reddit.com/r/dataisugly). I labeled each visualization and put them into a gallery. [[Dataset]](https://github.com/leoyuholo/bad-vis-images) [[GitHub]](https://github.com/leoyuholo/bad-vis-browser)
 
