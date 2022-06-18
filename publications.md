@@ -1,5 +1,5 @@
 ### Misinformed by Visualization: What Do We Learn From Misinformative Visualizations?
-> <u>**Leo Yu Ho Lo**</u>, Ayush Gupta, Kento Shigyo, Aoyu Wu, Enrico Bertini, Huamin Qu, EuroVis 2022 [[Project]](https://leoyuholo.github.io/bad-vis-browser) [[arXiv]](https://arxiv.org/pdf/2204.09548.pdf)
+> <u>**Leo Yu Ho Lo**</u>, Ayush Gupta, Kento Shigyo, Aoyu Wu, Enrico Bertini, Huamin Qu, EuroVis 2022 [[Project]](https://leoyuholo.github.io/bad-vis-browser) [[arXiv]](https://arxiv.org/pdf/2204.09548.pdf) [[Appendix]](https://github.com/leoyuholo/bad-vis-browser/blob/master/misinformed_by_visualization_appendix.pdf) [[OSF]](https://osf.io/wghxd) [[Slides]](https://bit.ly/misinfovis) [[Supplementary Materials]](https://bit.ly/misinfovis-tags)
 
 ### Causal Perception in Question-Answering Systems
 > Po-Ming Law, <u>**Leo Yu Ho Lo**</u>, Alex Endert, John Stasko, Huamin Qu, 2021 ACM CHI Conference on Human Factors in Computing Systems [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3411764.3445444)
