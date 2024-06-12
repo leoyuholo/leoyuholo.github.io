@@ -43,6 +43,8 @@ html
       .l-row#publication
         .l-row-header#publication-header
           h2 Publications
+          if basicinfo.contacts.googlescholar
+            a(target="_blank", href="https://scholar.google.com/citations?user=" + basicinfo.contacts.googlescholar)= "Google Scholar"
         .l-row-content#publication-content
           .md-content
             include:markdown-it(html=true) publications.md

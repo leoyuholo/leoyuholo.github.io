@@ -1,4 +1,4 @@
-### PhD Student at [VisLab](http://vis.cse.ust.hk/) of HKUST, mid 2020 - current
+### PhD Student at [VisLab](http://vis.cse.ust.hk/) of HKUST, mid 2020 - mid 2024
 > I continue my study in data visualization as a PhD student. I have learned a lot from the visualization community, and determined to contibute to the community, as a researcher.
 
 ### MPhil Student at [VisLab](http://vis.cse.ust.hk/) of HKUST, mid 2018 - mid 2020

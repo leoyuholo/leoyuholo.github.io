@@ -2,7 +2,7 @@ I read a lot. I like the feeling of knowing more about this world.
 
 Below is my self-tracking list.
 
-All Time Favourite:
+My Favourite Picks:
 - [張五常 (Steven Ng-Sheong Cheung)]
 - [The World is Flat (Thomas Friedman)]
 - [3 idiots (Movie)]
