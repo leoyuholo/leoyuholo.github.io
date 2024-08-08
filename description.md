@@ -1,4 +1,4 @@
-__Hi, there! I am Leo, and I live in Toronto, Canada. I am soon completing my PhD study at [VisLab](http://vis.cse.ust.hk/) of HKUST.__
+__Hi, there! I am Leo, and I live in Toronto, Canada. I am soon completing my PhD study at [VisLab](http://vis.cse.ust.hk/) of HKUST in 2024.__
 
 __My primary research focuses on data visualization and addressing misleading information. Before my PhD study, I had completed my MPhil in Computer Science at HKUST and BSc. Computer Science at CUHK and worked as a Software Engineer for several years.__
 

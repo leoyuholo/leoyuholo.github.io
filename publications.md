@@ -1,7 +1,7 @@
-<!-- ### How Good (Or Bad) Are LLMs in Detecting Misleading Visualizations
+### How Good (Or Bad) Are LLMs in Detecting Misleading Visualizations
 > <u>**Leo Yu-Ho Lo**</u> and Huamin Qu  
-> [(Accepted, To be appeared) 2024 IEEE Transactions on Visualization and Computer Graphics (TVCG)]()  
-> [[arXiv]]() -->
+> [(Accepted, To be appeared in) 2024 IEEE Transactions on Visualization and Computer Graphics (TVCG)]()  
+> [[arXiv]](https://arxiv.org/abs/2407.17291)
 
 ### Why Change My Design: Explaining Poorly Constructed Visualization Designs with Explorable Explanations
 > <u>**Leo Yu-Ho Lo**</u>, Yifan Cao, Leni Yang and Huamin Qu  
