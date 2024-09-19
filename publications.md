@@ -1,11 +1,11 @@
 ### How Good (Or Bad) Are LLMs in Detecting Misleading Visualizations
 > <u>**Leo Yu-Ho Lo**</u> and Huamin Qu  
-> [(Accepted, To be appeared in) 2024 IEEE Transactions on Visualization and Computer Graphics (TVCG)]()  
+> [2024 IEEE Transactions on Visualization and Computer Graphics (TVCG)](https://ieeexplore.ieee.org/abstract/document/10679256)  
 > [[arXiv]](https://arxiv.org/abs/2407.17291)
 
 ### Why Change My Design: Explaining Poorly Constructed Visualization Designs with Explorable Explanations
 > <u>**Leo Yu-Ho Lo**</u>, Yifan Cao, Leni Yang and Huamin Qu  
-> [2023 IEEE Transactions on Visualization and Computer Graphics (TVCG)](https://ieeexplore.ieee.org/abstract/document/10299537)
+> [2023 IEEE Transactions on Visualization and Computer Graphics (TVCG)](https://ieeexplore.ieee.org/abstract/document/10299537)  
 > [[arXiv]](https://arxiv.org/abs/2309.01445)
 
 ### FoodWise: Food Waste Reduction and Behavior Change on Campus with Data Visualization and Gamification
@@ -35,7 +35,7 @@
 > [2021 ACM Conference on Human Factors in Computing Systems (CHI)](https://dl.acm.org/doi/pdf/10.1145/3411764.3445444)  
 > [[arXiv]](https://arxiv.org/abs/2012.14477)
 
-### SirenLess: reveal the intention behind news
+### SirenLess: Reveal the Intention Behind News
 > Xumeng Chen, <u>**Leo Yu Ho Lo**</u> and Huamin Qu, 2020  
 > [[arXiv]](https://arxiv.org/abs/2001.02731)
 
@@ -43,7 +43,7 @@
 > <u>**Leo Yu Ho Lo**</u>, Yao Ming and Huamin Qu  
 > [2019 IEEE Visualization Conference (VIS)](https://ieeexplore.ieee.org/abstract/document/8933751)  
 > *Best Short Paper Honorable Mention Award*  
-> [[Project]](https://github.com/leoyuholo/learning-vis-tools) [[arXiv]](https://arxiv.org/abs/1907.08796)
+> [[GitHub]](https://github.com/leoyuholo/learning-vis-tools) [[arXiv]](https://arxiv.org/abs/1907.08796)
 
 ### Visual Analytics of Student Learning Behaviors on K-12 Mathematics E-learning Platforms
 > Meng Xia, Huan Wei, Min Xu, <u>**Leo Yu Ho Lo**</u>, Yong Wang, Rong Zhang and Huamin Qu  
