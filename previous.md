@@ -15,6 +15,8 @@
 
 ### Software Engineer of [ENGG1110 Online Course](http://tywong.github.io/gitbook-engg1110/) at CUHK, 2015 - 2016
 > With [Dr. Wong Tsz Yeung](http://www.cse.cuhk.edu.hk/~tywong/html/index.html), we created and taught an online course of hundreds engineering students at CUHK, including [course materials (gitbook)](https://www.youtube.com/watch?v=SLM3dcWTUuU), assignments (supported by [codeSubmit](https://github.com/leoyuholo/codesubmit)) and project (supported by [aimole](https://github.com/leoyuholo/aimole)).
+<!-- video: https://www.youtube.com/watch?v=3sDxCL4jW24 -->
+<!-- web page: https://studio.erg.cuhk.edu.hk/micro-modules/tdleg-micro-modules/engg1110-program-solving-programming -->
 
 ### Software Engineer of Mobigator Technology Group, 2013 - 2014
 > Mobigator is a healthcare management software consulting firm. We delivered a communicable disease information system and deployed to the Centre for Health Protection of Hong Kong Government.

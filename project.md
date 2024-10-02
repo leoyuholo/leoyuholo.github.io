@@ -1,3 +1,10 @@
+### Thesis: On Understanding Misleading Visualizations, Automatic Detection, and Prevention
+> Data visualizations are powerful tools for gaining insights from data but there is also potential to be misled by visualizations. My PhD thesis investigate this negative potential of data visualizations and develop guardrails to prevent this negative impact. Three published works on this topic constituted the main theme of my PhD thesis.  
+<!-- [[Thesis (To be archived in HKUST library)]](https://lbezone.hkust.edu.hk/rse/?search_btn=Search&s=lo+yu+ho&scopename=electronic-theses#)   -->
+[[Misinformed by Visualization: What Do We Learn From Misinformative Visualizations?]](https://diglib.eg.org/items/146d68d4-aa5e-4f6d-a135-5999320ee662)  
+[[Why Change My Design: Explaining Poorly Constructed Visualization Designs with Explorable Explanations]](https://ieeexplore.ieee.org/abstract/document/10299537)  
+[[How Good (Or Bad) Are LLMs in Detecting Misleading Visualizations]](https://ieeexplore.ieee.org/abstract/document/10679256)  
+
 ### Smart Canteen Food Waste Analysis
 > A computer vision system that collects and analyzes food tray images to provide analysis on food consumption and waste patterns in the canteens at HKUST. [[Project]](https://ssc.hkust.edu.hk/projects/protecting-our-scarce-resources/food-waste-analytics-and-visual-feedback-for-benchmarking)
 
