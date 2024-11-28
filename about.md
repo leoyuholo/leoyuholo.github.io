@@ -13,9 +13,10 @@ My Favourite Picks:
 - [Coursera: Machine Learning (Andrew Ng)]
 - [Coursera: Learning How to Learn (Barbara Oakley & Terrence Sejnowski)]
 - [fast.ai (Jeremy Howard & Rachel Thomas)]
+- [Sapiens: A Brief History of Humankind (Yuval Noah Harari)]
 
 During work and study at HKUST (mid 2017 - current):
-- [The Three-Body Problem (Liu Cixin)](https://www.amazon.ca/Three-Body-Problem-Cixin-Liu/dp/0765382032)
+- [The Three-Body Problem (Liu Cixin)](https://www.amazon.com/Three-Body-Problem-Cixin-Liu/dp/0765382032)
 - [Rick Steves Europe Through the Back Door: The Travel Skills Handbook (Rick Steves)](https://www.amazon.com/Rick-Steves-Europe-Through-Back/dp/1631216252)
 - [Rick Steves' Europe 101: History and Art for the Traveler (Rick Steves, Gene Openshaw)](https://www.amazon.com/Rick-Steves-Europe-101-Traveler/dp/1566915163)
 - [The Illustrated History of Art (David Piper)](https://www.amazon.com/Illustrated-History-Art-David-Piper/dp/0753701790)
@@ -24,7 +25,7 @@ During work and study at HKUST (mid 2017 - current):
 - [Quiet: The Power of Introverts in a World That Can't Stop Talking (Susan Cain)](https://www.amazon.com/Quiet-Power-Introverts-World-Talking/dp/0307352153)
 - [Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones (James Clear)](https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299)
 - [Give and Take: Why Helping Others Drives Our Success (Adam Grant)](https://www.amazon.com/Give-Take-Helping-Others-Success/dp/0143124986)
-- [Ways of Knowing in HCI](https://www.amazon.ca/Ways-Knowing-HCI-Judith-Olson/dp/1493903772)
+- [Ways of Knowing in HCI](https://www.amazon.com/Ways-Knowing-HCI-Judith-Olson/dp/1493903772)
 - [How to Lie with Maps (Mark Monmonier)](https://www.amazon.com/How-Lie-Maps-Mark-Monmonier/dp/0226534219)
 - [How to Lie with Statistics (Darrell Huff)](https://www.amazon.com/How-Lie-Statistics-Darrell-Huff/dp/0393310728)
 - [You're Not Listening: What You're Missing and Why It Matters (Kate Murphy)](https://www.amazon.com/Youre-Not-Listening-Missing-Matters/dp/1250297192)
