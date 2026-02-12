@@ -13,7 +13,7 @@
     "dev": "concurrently \"npm run watch\" \"npm run lite\""
   },
   "devDependencies": {
-    "browser-sync": "^3.0.2",
+    "browser-sync": "^3.0.4",
     "concurrently": "^8.2.2",
     "html-minifier": "^4.0.0",
     "jstransformer-markdown-it": "^3.0.0",
